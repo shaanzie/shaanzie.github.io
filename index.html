@@ -1,494 +1,295 @@
 <!doctype html>
 <html lang="en">
-
 <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <link rel="icon" href="img/favicon.png" type="image/png">
-    <title>Ishaan Lagwankar</title>
-    <!-- Bootstrap CSS -->
-    <link rel="stylesheet" href="css/bootstrap.css">
-    <link rel="stylesheet" href="vendors/linericon/style.css">
-    <link rel="stylesheet" href="css/font-awesome.min.css">
-    <link rel="stylesheet" href="vendors/owl-carousel/owl.carousel.min.css">
-    <link rel="stylesheet" href="vendors/lightbox/simpleLightbox.css">
-    <link rel="stylesheet" href="vendors/nice-select/css/nice-select.css">
-    <link rel="stylesheet" href="vendors/animate-css/animate.css">
-    <link rel="stylesheet" href="vendors/popup/magnific-popup.css">
-    <link rel="stylesheet" href="vendors/flaticon/flaticon.css">
-    <!-- main css -->
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="stylesheet" href="css/responsive.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ishaan Lagwankar</title>
+  <meta name="description" content="Ishaan Lagwankar — Ph.D. student in Computer Science and Engineering at Michigan State University, working on distributed systems, delay tolerant networking, and ns-3.">
+  <meta property="og:title" content="Ishaan Lagwankar">
+  <meta property="og:description" content="Ph.D. student at Michigan State University · Distributed Systems &amp; Networks">
+  <meta property="og:image" content="img/dp.jpeg">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
-
 <body>
 
-    <!--================Header Menu Area =================-->
-    <header class="header_area">
-        <div class="main_menu">
-            <nav class="navbar navbar-expand-lg navbar-light">
-                <div class="container box_1620">
-                    <!-- Brand and toggle get grouped for better mobile display -->
-                    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-							<span class="icon-bar"></span>
-							<span class="icon-bar"></span>
-							<span class="icon-bar"></span>
-						</button>
-                    <!-- Collect the nav links, forms, and other content for toggling -->
-                    <div class="collapse navbar-collapse offset" id="navbarSupportedContent">
-                        <ul class="nav navbar-nav menu_nav ml-auto">
-                            <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
-                            <li class="nav-item"><a class="nav-link" href="services.html">Projects</a></li>
-                            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </nav>
+<header class="topbar">
+  <nav class="wrap nav">
+    <a class="brand" href="#top">Ishaan Lagwankar</a>
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="CV.pdf">CV</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top" class="wrap">
+
+  <!-- ============ Intro ============ -->
+  <section class="intro">
+    <img class="portrait" src="img/dp.jpeg" alt="Portrait of Ishaan Lagwankar" width="180" height="180">
+    <div>
+      <h1>Ishaan Lagwankar</h1>
+      <p class="role">Ph.D. Student, Computer Science and Engineering<br>Michigan State University</p>
+      <p>
+        I work on <strong>distributed systems and computer networks</strong>: how to reason about time,
+        causality, and connectivity when clocks drift, links disappear, and messages take minutes to arrive.
+        My recent work builds simulation infrastructure for <strong>delay tolerant and deep-space networks</strong>
+        in ns-3, in collaboration with NASA, alongside <strong>compact logical clocks</strong> for tracing
+        and replaying distributed computations.
+      </p>
+      <ul class="links">
+        <li><a href="mailto:lagwanka@msu.edu">lagwanka@msu.edu</a></li>
+        <li><a href="https://github.com/shaanzie">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/ishaan-lagwankar/">LinkedIn</a></li>
+        <li><a href="CV.pdf">CV (PDF)</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ Highlights ============ -->
+  <section class="highlights" aria-label="Highlights">
+    <div><span class="tag award">Best Paper</span> ICNS3 2026: <em>Simulating Delay Tolerant Networking with ns-3</em></div>
+    <div><span class="tag">Collaboration</span> NASA Interplanetary Networking, with Alan G. Hylton (2025–present)</div>
+    <div><span class="tag">Open Source</span> Three contributions merged into <a href="https://gitlab.com/nsnam/ns-3-dev">ns-3</a>: DTN, clock skew, replay clocks</div>
+  </section>
+
+  <!-- ============ Research ============ -->
+  <section id="research">
+    <h2>Research</h2>
+    <div class="grid two">
+      <article class="card">
+        <h3>Interplanetary &amp; delay tolerant networking</h3>
+        <p>A native Bundle Protocol v7 stack for ns-3 with UDP, TCP, and LTP convergence layers and Contact Graph
+          Routing, validated on the Mars Relay Network and Starlink topologies of up to 8,192 nodes. A companion study of
+          TCP over LunaNet and Mars relays spans 560,000+ simulation runs.</p>
+      </article>
+      <article class="card">
+        <h3>Time and causality in distributed systems</h3>
+        <p>Replay Clocks compress vector clocks by almost 90% while preserving causality, so distributed computations
+          can be replayed offline, even on constrained networks like LoRaWAN. Clock skew models bring realistic drift
+          to ns-3 for testing consensus and leader election.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ Publications ============ -->
+  <section id="publications">
+    <h2>Publications</h2>
+
+    <h3 class="sub">Conference papers</h3>
+    <ol class="pubs">
+      <li>
+        <span class="title">Simulating Delay Tolerant Networking with ns-3</span>
+        <span class="authors"><b>I. Lagwankar</b>, G. Klevering, A. G. Hylton, S. S. Kulkarni</span>
+        <span class="venue">International Conference on ns-3 (ICNS3), 2026, pp. 62–72</span>
+        <span class="tag award">Best Paper</span>
+        <a class="tag link" href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2826">Code</a>
+      </li>
+      <li>
+        <span class="title">Clock Skew Models for ns-3</span>
+        <span class="authors"><b>I. K. Lagwankar</b>, S. S. Kulkarni</span>
+        <span class="venue">International Conference on ns-3 (ICNS3 ’25), ACM, 2025, pp. 70–81</span>
+        <a class="tag link" href="https://doi.org/10.1145/3747204.3747208">DOI</a>
+        <a class="tag link" href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2533">Code</a>
+      </li>
+      <li>
+        <span class="title">Replay Clocks</span>
+        <span class="authors"><b>I. Lagwankar</b>, S. S. Kulkarni</span>
+        <span class="venue">25th International Conference on Distributed Computing and Networking (ICDCN), 2024, pp. 114–123</span>
+        <a class="tag link" href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2547">Code</a>
+      </li>
+      <li>
+        <span class="title">The Log Structured Merge Forest</span>
+        <span class="authors">A. Kumaraswamy, <b>I. Lagwankar</b>, M. Tejvi, S. N. Anjan, S. Kalambur</span>
+        <span class="venue">IEEE International Conference on Cloud Computing in Emerging Markets (CCEM), 2021, pp. 23–30</span>
+        <span class="tag award">Best Paper</span>
+      </li>
+      <li>
+        <span class="title">Impact of Map-Reduce Framework on Hadoop and Spark MR Application Performance</span>
+        <span class="authors"><b>I. Lagwankar</b>, A. N. Sankaranarayanan, S. Kalambur</span>
+        <span class="venue">IEEE International Conference on Big Data (Big Data), 2020, pp. 2763–2772</span>
+      </li>
+      <li>
+        <span class="title">Efficient Thermography Guided Learning for Breast Cancer Detection</span>
+        <span class="authors">V. Rajashekar, <b>I. Lagwankar</b>, D. P. SN, R. Nagpal</span>
+        <span class="venue">ICA3PP 2020, Springer, pp. 592–600</span>
+        <a class="tag link" href="https://link.springer.com/chapter/10.1007/978-3-030-60248-2_40">Paper</a>
+      </li>
+    </ol>
+
+    <h3 class="sub">Journal articles &amp; preprints</h3>
+    <ol class="pubs">
+      <li>
+        <span class="title">Replay Clocks for Resource Constrained Distributed Systems</span>
+        <span class="authors"><b>I. Lagwankar</b>, S. S. Kulkarni</span>
+        <span class="venue">Preprint, SSRN 7150955</span>
+      </li>
+      <li>
+        <span class="title">Testing New Physics Models with Global Comparisons to Collider Measurements: The Contur Toolkit</span>
+        <span class="authors">A. Buckley, J. M. Butterworth, L. Corpe, M. Habedank, D. Huang, D. Yallup, M. Altakach, G. Bassman, <b>I. Lagwankar</b>, J. Rocamonde, et al.</span>
+        <span class="venue">SciPost Physics Core 4(2), 013, 2021</span>
+        <a class="tag link" href="https://www.scipost.org/SciPostPhysCore.4.2.013">Paper</a>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ Projects ============ -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid three">
+      <article class="card">
+        <h3>DTN Stack for ns-3</h3>
+        <p>Bundle Protocol v7 with UDP, TCP, and LTP convergence layers and three Dijkstra-based Contact Graph Routing
+          variants, built with NASA. Validated on the Mars Relay Network and on Starlink topologies of up to 8,192 nodes.</p>
+        <p class="meta"><span class="tag award">Best Paper, ICNS3 2026</span> <a href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2826">MR #2826</a></p>
+      </article>
+      <article class="card">
+        <h3>TCP in Deep-Space Networks</h3>
+        <p>Benchmarked NewReno, Cubic, BBR, and Hybla end-to-end and as DTN convergence layers on LunaNet and the Mars
+          Relay Network across 560,000+ ns-3 runs. End-to-end TCP completes no Mars transfers; DTN with tuned TCP succeeds.</p>
+      </article>
+      <article class="card">
+        <h3>PyCG-DTN</h3>
+        <p>Generates contact plans and link rates for space networks from NASA SPICE ephemerides and dynamic link
+          budgets.</p>
+        <p class="meta">Poster, Michigan Space Grant Consortium 2026</p>
+      </article>
+      <article class="card">
+        <h3>Replay Clocks</h3>
+        <p>Vector clock compression that shrinks clocks by almost 90% while preserving causality. On LoRaWAN, cut
+          transmission latency by 85% and end-to-end latency by 90%.</p>
+        <p class="meta"><a href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2547">MR #2547</a></p>
+      </article>
+      <article class="card">
+        <h3>Clock Skew Models for ns-3</h3>
+        <p>Per-node clock drift and an NTP-style synchronization layer for ns-3, which previously gave every node a
+          perfect global clock.</p>
+        <p class="meta"><a href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2533">MR #2533</a></p>
+      </article>
+      <article class="card">
+        <h3>Causality Diagrams with HVCs</h3>
+        <p>A tracer that turns hybrid vector clock timestamps into swimlane diagrams for locating failures in
+          distributed systems, with an API reusable across frameworks.</p>
+      </article>
+      <article class="card">
+        <h3>Log Structured Merge Forest</h3>
+        <p>A distributed LSM-tree storage layer on LevelDB that schedules compaction around live traffic, cutting tail
+          latency spikes by 90%.</p>
+        <p class="meta"><span class="tag award">Best Paper, IEEE CCEM 2021</span></p>
+      </article>
+      <article class="card">
+        <h3>CONTUR Visualiser</h3>
+        <p>A web platform presenting LHC simulation results from CERN for the CONTUR toolkit (UCL / Glasgow),
+          adopted by 5,500+ researchers.</p>
+      </article>
+      <article class="card">
+        <h3>Phase Characterisation of Hadoop</h3>
+        <p>Analyzed Big Data Motif runs with Hadoop and BigDataBench to find minimal signals for resource management
+          in the cloud.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ Experience ============ -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="timeline">
+      <li>
+        <span class="when">2022 – present</span>
+        <div>
+          <h3>Course Instructor, Technical Program Manager &amp; Teaching Assistant</h3>
+          <p class="org">Michigan State University</p>
+          <p>Technical program manager for 10 CSE Capstone teams on industry-sponsored projects (Stripe, Henry Ford,
+            Ultra Security, and more). Lead instructor for CSE 220: Programming in C (110 students). TA for CSE 260,
+            CSE 431, and CSE 422, reaching 360+ students.</p>
         </div>
-    </header>
-    <!--================Header Menu Area =================-->
-
-    <!--================Home Banner Area =================-->
-    <section class="home_banner_area">
-        <div class="container box_1620">
-            <div class="banner_inner d-flex align-items-center">
-                <div class="banner_content">
-                    <div class="media">
-                        <div class="d-flex">
-                            <img src="img/personal.jpg" alt="" height="500">
-                        </div>
-                        <div class="media-body">
-                            <div class="personal_text">
-                                <h6>Hello! I am</h6>
-                                <h3>Ishaan Lagwankar</h3>
-                                <h4>Final Year Student at PES University</h4>
-                                <p>I am currently in my 4th year at PES University, studying Computer Science Engineering.</p>
-                                <ul class="list basic_info">
-                                    <li><a href="#"><i class="lnr lnr-calendar-full"></i> 14th February 1999</a></li>
-                                    <li><a href="mailto:ishaanlagwankar@gmail.com"><i class="lnr lnr-envelope"></i>ishaanlagwankar@gmail.com</a></li>
-                                    <li><a href="#"><i class="lnr lnr-home"></i>Bangalore, India</a></li>
-                                </ul>
-                                <ul class="list personal_social">
-                                    <li><a href="https://www.github.com/shaanzie"><i class="fa fa-github"></i></a></li>
-                                    <li><a href="https://www.linkedin.com/in/ishaan-lagwankar/"><i class="fa fa-linkedin"></i></a></li>
-                                </ul>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      </li>
+      <li>
+        <span class="when">2021 – 2022</span>
+        <div>
+          <h3>Associate Data Scientist</h3>
+          <p class="org">Compliance Division, Societe Generale Global Solutions Centre</p>
+          <p>Built financial surveillance controls in C++ and Python, automated Spark and Hadoop pipelines over
+            ~20 TB of daily stock data, and replaced a legacy deployment tool with Jenkins CI/CD, cutting operational
+            costs by 60%.</p>
         </div>
-    </section>
-    <!--================End Home Banner Area =================-->
-
-    <!--================Welcome Area =================-->
-    <section class="welcome_area p_120">
-        <div class="container">
-            <div class="row welcome_inner">
-                <div class="col-lg-6">
-                    <div class="welcome_text">
-                        <h4>About Myself</h4>
-                        <p>Final year student in Computer Science Engineering at PES University. I am passionate about open source development, research and optimizing production grade code. My proficiency lies in distributed systems design and machine learning,
-                            with a specialisation in systems architecture and design.</p>
-                        <div class="row">
-                            <div class="col-md-4">
-                                <div class="wel_item">
-                                    <i class="lnr lnr-book"></i>
-                                    <h4>39</h4>
-                                    <p>Completed Projects</p>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="wel_item">
-                                    <i class="lnr lnr-database"></i>
-                                    <h4>1</h4>
-                                    <p>Publication</p>
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <h1 class="mb-30 title_color">EXPERTISE</h3>
-                        <div class="single-defination">
-                            <h4 class="mb-20">Cloud Computing and Distributed Architecture Design</h4>
-                            <ul class="unordered-list"></ul>
-                            <li>Docker</li>
-                            <li>Kubernetes</li>
-                            </ul>
-                        </div>
-                        <br>
-                        <div class="single-defination">
-                            <h4 class="mb-20">Big Data Analytics</h4>
-                            <ul class="unordered-list"></ul>
-                            <li>Apache Hadoop</li>
-                            <li>Apache Spark</li>
-                            <li>Apache Kafka</li>
-                            <li>Dask</li>
-                            <li>Robinhood Faust</li>
-                            </ul>
-                        </div>
-                        <br>
-                        <div class="single-defination">
-                            <h4 class="mb-20">Machine Learning and NLP</h4>
-                            <ul class="unordered-list"></ul>
-                            <li>Tensorflow</li>
-                            <li>Pytorch</li>
-                            <li>Keras</li>
-                            <li>NLTK</li>
-                            <li>SpaCy</li>
-                            </ul>
-                        </div>
-                </div>
-            </div>
+      </li>
+      <li>
+        <span class="when">2020</span>
+        <div>
+          <h3>Summer Student</h3>
+          <p class="org">ATLAS Group, University College London &amp; University of Glasgow</p>
+          <p>Designed the CONTUR visualization system for identifying energy patterns in LHC collisions at CERN.</p>
         </div>
-    </section>
-    <!--================End Welcome Area =================-->
-
-    <!--================My Tabs Area =================-->
-    <section class="mytabs_area p_120">
-        <div class="container">
-            <div class="tabs_inner">
-                <ul class="nav nav-tabs" id="myTab" role="tablist">
-                    <li class="nav-item">
-                        <a class="nav-link active" id="home-tab" data-toggle="tab" href="#home" role="tab" aria-controls="home" aria-selected="true">My Experiences</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" id="profile-tab" data-toggle="tab" href="#profile" role="tab" aria-controls="profile" aria-selected="false">My Education</a>
-                    </li>
-                </ul>
-                <div class="tab-content" id="myTabContent">
-                    <div class="tab-pane fade show active" id="home" role="tabpanel" aria-labelledby="home-tab">
-                        <ul class="list">
-                            <li>
-                                <span></span>
-                                <div class="media">
-                                    <div class="d-flex">
-                                        <p>May 2020 to present</p>
-                                    </div>
-                                    <div class="media-body">
-                                        <h4>University College London and University of Glasgow</h4>
-                                        <p>Summer Project Student <br />Remote</p>
-                                    </div>
-                                </div>
-                            </li>
-                            <li>
-                                <span></span>
-                                <div class="media">
-                                    <div class="d-flex">
-                                        <p>Aug 2020 to present</p>
-                                    </div>
-                                    <div class="media-body">
-                                        <h4>Centre for Cloud Computing and Big Data</h4>
-                                        <p>Teaching Assistant <br />Big Data at PES University</p>
-                                    </div>
-                                </div>
-                            </li>
-
-                            <li>
-                                <span></span>
-                                <div class="media">
-                                    <div class="d-flex">
-                                        <p>Apr 2019 to present</p>
-                                    </div>
-                                    <div class="media-body">
-                                        <h4>PESU Innovation Lab</h4>
-                                        <p>Head and Project Mentor <br />PES University</p>
-                                    </div>
-                                </div>
-                            </li>
-                            <li>
-                                <span></span>
-                                <div class="media">
-                                    <div class="d-flex">
-                                        <p>Mar 2019 to Aug 2020</p>
-                                    </div>
-                                    <div class="media-body">
-                                        <h4>Developer Student Clubs, powered by Google Developers</h4>
-                                        <p>Core Member for Machine Learning and Event Management<br />PES University</p>
-                                    </div>
-                                </div>
-                            </li>
-                            <li>
-                                <span></span>
-                                <div class="media">
-                                    <div class="d-flex">
-                                        <p>Jan 2019 to present</p>
-                                    </div>
-                                    <div class="media-body">
-                                        <h4>Centre for Cloud Computing and Big Data</h4>
-                                        <p>Project Intern<br />PES University</p>
-                                    </div>
-                                </div>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="tab-pane fade" id="profile" role="tabpanel" aria-labelledby="profile-tab">
-                        <ul class="list">
-                            <li>
-                                <span></span>
-                                <div class="media">
-                                    <div class="d-flex">
-                                        <p>Aug 2017 to present</p>
-                                    </div>
-                                    <div class="media-body">
-                                        <h4>PES University</h4>
-                                        <h5>B.Tech in Computer Science Engineering</h5>
-                                        <p>CGPA: 8.97 (Upto 6th Semester)</p>
-                                    </div>
-                                </div>
-                            </li>
-                            <li>
-                                <span></span>
-                                <div class="media">
-                                    <div class="d-flex">
-                                        <p>Jun 2015 to Mar 2017</p>
-                                    </div>
-                                    <div class="media-body">
-                                        <h4>National Public School, Yeshwanthpur</h4>
-                                        <h5>GED</h5>
-                                        <p>Percentage: 94.8%</p>
-                                    </div>
-                                </div>
-                            </li>
-
-                        </ul>
-                    </div>
-                </div>
-            </div>
+      </li>
+      <li>
+        <span class="when">2018 – 2021</span>
+        <div>
+          <h3>Research Intern</h3>
+          <p class="org">Centre for Cloud Computing &amp; Big Data, PES University</p>
+          <p>Designed compaction-aware distributed storage on LevelDB, cutting p90 tail latency by 90%.</p>
         </div>
-    </section>
-    <!--================End My Tabs Area =================-->
-
-    <!--================Feature Area =================-->
-    <section class="feature_area p_120">
-        <div class="container">
-            <div class="main_title">
-                <h2>Core Competencies</h2>
-            </div>
-            <div class="feature_inner row">
-                <div class="col-lg-4 col-md-6">
-                    <div class="feature_item">
-                        <i class="flaticon-city"></i>
-                        <h4>Big Data and Distributed Computing</h4>
-                        <p>Working on multiple projects involving the Apache Ecosystem, with skills in Hadoop, Spark and Kafka.</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                    <div class="feature_item">
-                        <i class="flaticon-skyline"></i>
-                        <h4>Cloud Computing</h4>
-                        <p>Experience with CI/CD development, with expertise in Docker, Docker Swarms and Kubernetes</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6">
-                    <div class="feature_item">
-                        <i class="flaticon-sketch"></i>
-                        <h4>Machine Learning</h4>
-                        <p>Have worked with Keras, Tensorflow and Pytorch in production environments.</p>
-                    </div>
-                </div>
-            </div>
+      </li>
+      <li>
+        <span class="when">2019 – 2021</span>
+        <div>
+          <h3>Head of Operations</h3>
+          <p class="org">Microsoft Innovation Lab, PES University</p>
+          <p>Led the university's largest student research community and mentored four projects in NLP, scalable AI,
+            and reinforcement learning.</p>
         </div>
-    </section>
-    <!--================End Feature Area =================-->
+      </li>
+    </ol>
+  </section>
 
-    <!--================Home Publications Area =================-->
-    <section class="home_gallery_area p_120">
-        <div class="container">
-            <div class="main_title">
-                <h2>Publications</h2>
-            </div>
-            <div class="isotope_fillter">
-                <ul class="gallery_filter list">
-                    <li class="active" data-filter="*"><a href="#">All</a></li>
-                    <li data-filter=".BD"><a href="#">Big Data</a></li>
-                    <li data-filter=".CC"><a href="#">Cloud Computing</a></li>
-                    <li data-filter=".ML">
-                        <a href="#">Machine Learning</a>
-                    </li>
-                    <li data-filter=".Other"><a href="#">Miscellaneous</a></li>
-                </ul>
-            </div>
+  <!-- ============ Education ============ -->
+  <section id="education">
+    <h2>Education</h2>
+    <ol class="timeline">
+      <li>
+        <span class="when">2024 – present</span>
+        <div>
+          <h3>Ph.D., Computer Science and Engineering</h3>
+          <p class="org">Michigan State University · Distributed Systems and Computer Networks</p>
         </div>
-        <div class="container">
-            <div class="gallery_f_inner row imageGallery1">
-                <div class="col-lg-4 col-md-4 col-sm-6 brand manipul creative BD ML">
-                    <a href="https://link.springer.com/chapter/10.1007/978-3-030-60248-2_40">
-                        <div class="h_gallery_item">
-                            <div class="g_img_item">
-                                <img class="img-fluid" src="img/gallery/breastcancer.jpg" height="340" width="339" alt="">
-                            </div>
-                            <div class="g_item_text">
-                                <h4>Efficient Thermography Based Breast Cancer Detection</h4>
-                                <p>ICA3PP 2020, Volume 3</p>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-
-            </div>
+      </li>
+      <li>
+        <span class="when">2022 – 2024</span>
+        <div>
+          <h3>M.Sc., Computer Science and Engineering</h3>
+          <p class="org">Michigan State University · GPA 4.0/4.0</p>
+          <p>Thesis: <em>Tracing Distributed Algorithms using Replay Clocks</em></p>
         </div>
-    </section>
-    <!--================End Home Gallery Area =================-->
-
-
-    <!--================Home Gallery Area =================-->
-    <section class="home_gallery_area p_120">
-        <div class="container">
-            <div class="main_title">
-                <h2>Featured Projects</h2>
-                <p>These represent my work in my undergraduate program.</p>
-            </div>
-            <div class="isotope_fillter">
-                <ul class="gallery_filter list">
-                    <li class="active" data-filter="*"><a href="#">All</a></li>
-                    <li data-filter=".BD"><a href="#">Big Data</a></li>
-                    <li data-filter=".CC"><a href="#">Cloud Computing</a></li>
-                    <li data-filter=".ML">
-                        <a href="#">Machine Learning</a>
-                    </li>
-                    <li data-filter=".Other"><a href="#">Miscellaneous</a></li>
-                </ul>
-            </div>
+      </li>
+      <li>
+        <span class="when">2017 – 2021</span>
+        <div>
+          <h3>B.Tech., Computer Science and Engineering</h3>
+          <p class="org">PES University · GPA 3.7/4.0</p>
         </div>
-        <div class="container">
-            <div class="gallery_f_inner row imageGallery1">
-                <div class="col-lg-4 col-md-4 col-sm-6 brand manipul design BD">
-                    <a href="https://drive.google.com/file/d/1De8GqNTlKxqQd3Xqg33hW16SMjYaD1Lv/view?usp=sharing">
-                        <div class="h_gallery_item">
-                            <div class="g_img_item">
-                                <img class="img-fluid" src="img/gallery/phase.png" height="340" width="339" alt="">
-                            </div>
-                            <div class="g_item_text">
-                                <h4>Phase Determination using Data Motifs</h4>
-                                <p>Centre for Cloud Computing and Big Data</p>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="col-lg-4 col-md-4 col-sm-6 brand manipul creative CC">
-                    <a href="gitlab.com/shaanzie/contur">
-                        <div class="h_gallery_item">
-                            <div class="g_img_item">
-                                <img class="img-fluid" src="img/gallery/UCL.jpg" height="340" width="339" alt="">
-                            </div>
-                            <div class="g_item_text">
-                                <h4>CONTUR Visualiser</h4>
-                                <p>University College London, University of Glasgow</p>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="col-lg-4 col-md-4 col-sm-6 brand manipul creative BD ML">
-                    <a href="https://link.springer.com/chapter/10.1007/978-3-030-60248-2_40">
-                        <div class="h_gallery_item">
-                            <div class="g_img_item">
-                                <img class="img-fluid" src="img/gallery/breastcancer.jpg" height="340" width="339" alt="">
-                            </div>
-                            <div class="g_item_text">
-                                <h4>Efficient Thermography Based Breast Cancer Detection</h4>
-                                <p>Accepted in ICA3PP 2020, inproceedings</p>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="col-lg-4 col-md-4 col-sm-6 brand manipul creative Other">
-                    <a href="https://github.com/shaanzie/headsup">
-                        <div class="h_gallery_item">
-                            <div class="g_img_item">
-                                <img class="img-fluid" src="img/gallery/headsup.jpg" height="340" width="339" alt="">
-                            </div>
-                            <div class="g_item_text">
-                                <h4>HeadsUp!: A smart helmet design</h4>
-                                <p>HackAsia 2020 Finals</p>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="col-lg-4 col-md-4 col-sm-6 brand manipul creative BD CC">
-                    <a href="https://github.com/shaanzie/MiniSQL">
-                        <div class="h_gallery_item">
-                            <div class="g_img_item">
-                                <img class="img-fluid" src="img/gallery/sql.jpg" height="340" width="339" alt="">
-                            </div>
-                            <div class="g_item_text">
-                                <h4>MiniSQL</h4>
-                                <p>A distributed SQL Engine running on Hadoop MapReduce</p>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-                <div class="col-lg-4 col-md-4 col-sm-6 brand manipul creative Other">
-                    <a href="https://github.com/shaanzie/QuickRef">
-                        <div class="h_gallery_item">
-                            <div class="g_img_item">
-                                <img class="img-fluid" src="img/gallery/doc.jpg" height="340" width="339" alt="">
-                            </div>
-                            <div class="g_item_text">
-                                <h4>QuickRef</h4>
-                                <p>A repository to learn widely used frameworks</p>
-                            </div>
-                        </div>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-    <!--================End Home Gallery Area =================-->
+      </li>
+    </ol>
+  </section>
 
+  <!-- ============ Awards ============ -->
+  <section id="awards">
+    <h2>Awards</h2>
+    <ul class="plain">
+      <li><span class="when">2026</span> Best Paper, International Conference on ns-3 (ICNS3)</li>
+      <li><span class="when">2021</span> Best Paper, IEEE CCEM</li>
+      <li><span class="when">2020</span> MRD Scholarship for Outstanding Student Performance, PES University</li>
+    </ul>
+  </section>
 
+</main>
 
-    <!--================Footer Area =================-->
-    <footer class="footer_area p_120">
-        <div class="container">
-            <div class="row footer_inner">
-                <div class="center" style="margin: auto;">
-                    <aside class="f_widget social_widget">
-                        <div class="f_title" style="text-align: center;">
-                            <h3>Get in touch!</h3>
-                        </div>
-                        <ul class="list">
-                            <li><a href="https://www.facebook.com/shaanzie.07/"><i class="fa fa-facebook"></i></a></li>
-                            <li><a href="https://twitter.com/shaanziee"><i class="fa fa-twitter"></i></a></li>
-                            <li><a href="https://www.instagram.com/shaaanziee/"><i class="fa fa-instagram"></i></a></li>
-                            <li><a href="https://www.linkedin.com/in/ishaan-lagwankar/"><i class="fa fa-linkedin"></i></a></li>
-                        </ul>
-                        <br>
+<footer class="wrap footer">
+  <p>© 2026 Ishaan Lagwankar · <a href="mailto:lagwanka@msu.edu">lagwanka@msu.edu</a></p>
+</footer>
 
-                    </aside>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <!--================End Footer Area =================-->
-
-
-
-
-
-
-    <!-- Optional JavaScript -->
-    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
-    <script src="js/jquery-3.3.1.min.js"></script>
-    <script src="js/popper.js"></script>
-    <script src="js/bootstrap.min.js"></script>
-    <script src="js/stellar.js"></script>
-    <script src="vendors/lightbox/simpleLightbox.min.js"></script>
-    <script src="vendors/nice-select/js/jquery.nice-select.min.js"></script>
-    <script src="vendors/isotope/imagesloaded.pkgd.min.js"></script>
-    <script src="vendors/isotope/isotope.pkgd.min.js"></script>
-    <script src="vendors/owl-carousel/owl.carousel.min.js"></script>
-    <script src="vendors/popup/jquery.magnific-popup.min.js"></script>
-    <script src="js/jquery.ajaxchimp.min.js"></script>
-    <script src="vendors/counter-up/jquery.waypoints.min.js"></script>
-    <script src="vendors/counter-up/jquery.counterup.min.js"></script>
-    <script src="js/mail-script.js"></script>
-    <script src="js/theme.js"></script>
 </body>
-
-</html>
-
 </html>
