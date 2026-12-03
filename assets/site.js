@@ -25,6 +25,23 @@
     });
   });
 
+  // Links to a tab's panel (e.g. nav "Publications" → #publications) open that tab.
+  function openFromHash(hash, scroll) {
+    var tab = tabs.find(function (t) { return "#" + t.getAttribute("aria-controls") === hash; });
+    if (!tab) return false;
+    selectTab(tab);
+    if (scroll) document.getElementById("experience").scrollIntoView();
+    return true;
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener("click", function (e) {
+      if (openFromHash(a.getAttribute("href"), true)) {
+        e.preventDefault();
+        history.replaceState(null, "", a.getAttribute("href"));
+      }
+    });
+  });
+
   // Highlight the entry being read (or hovered), filling the line down to it.
   timelines.forEach(function (tl) {
     var fill = document.createElement("span");
@@ -56,5 +73,5 @@
 
   window.addEventListener("scroll", update, { passive: true });
   window.addEventListener("resize", update);
-  update();
+  if (!openFromHash(location.hash, true)) update();
 })();

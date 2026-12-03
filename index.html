@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
-  <link rel="stylesheet" href="assets/site.css?v=4">
+  <link rel="stylesheet" href="assets/site.css?v=5">
 </head>
 <body>
 
@@ -86,10 +86,11 @@
 
   <!-- Experience -->
   <section id="experience">
-    <h2>Experience</h2>
-    <div class="tabs" role="tablist" aria-label="Experience type">
+    <h2>Experience &amp; Publications</h2>
+    <div class="tabs" role="tablist" aria-label="Experience and publications">
       <button role="tab" id="tab-academic" aria-controls="panel-academic" aria-selected="true">Academic</button>
       <button role="tab" id="tab-work" aria-controls="panel-work" aria-selected="false" tabindex="-1">Work</button>
+      <button role="tab" id="tab-publications" aria-controls="publications" aria-selected="false" tabindex="-1">Publications</button>
     </div>
 
     <div id="panel-academic" role="tabpanel" aria-labelledby="tab-academic">
@@ -169,6 +170,122 @@
         </li>
       </ol>
     </div>
+    <div id="publications" role="tabpanel" aria-labelledby="tab-publications" hidden>
+      <ol class="timeline">
+        <li class="pub">
+          <a href="https://doi.org/10.1145/3837358.3837366" target="_blank" rel="noopener">
+            <span class="when">2026</span>
+            <h3>Simulating Delay Tolerant Networking with ns-3</h3>
+            <p class="muted">ICNS3 2026 <span class="badge">Best Paper</span></p>
+            <ul>
+              <li>A native Bundle Protocol v7 stack for ns-3, with UDP, TCP, and LTP convergence layers.</li>
+              <li>Three Dijkstra-based Contact Graph Routing variants behind an extensible routing interface.</li>
+              <li>Validated through a Mars Relay Network study and on Starlink topologies of up to 8,192 nodes, in collaboration with NASA.</li>
+            </ul>
+            <p class="cite"><b>I. Lagwankar</b>, G. Klevering, A. G. Hylton, and S. S. Kulkarni, “Simulating delay tolerant networking with ns-3,” in <i>Proceedings of the 2026 International Conference on ns-3</i>, 2026, pp. 62–72.</p>
+            <span class="read">Read the paper →</span>
+          </a>
+        </li>
+        <li class="pub">
+          <a href="https://doi.org/10.1145/3747204.3747208" target="_blank" rel="noopener">
+            <span class="when">2025</span>
+            <h3>Clock Skew Models for ns-3</h3>
+            <p class="muted">ICNS3 2025</p>
+            <ul>
+              <li>Per-node clock drift models for ns-3, which previously gave every node a perfect global clock.</li>
+              <li>An NTP-style synchronization layer built on top of the drift models.</li>
+              <li>Lets consensus, leader election, and synchronization protocols be tested under realistic, controlled drift.</li>
+            </ul>
+            <p class="cite"><b>I. K. Lagwankar</b> and S. S. Kulkarni, “Clock skew models for ns-3,” in <i>Proceedings of the 2025 International Conference on ns-3</i> (ICNS3 ’25), ACM, 2025, pp. 70–81. doi: 10.1145/3747204.3747208.</p>
+            <span class="read">Read the paper →</span>
+          </a>
+        </li>
+        <li class="pub">
+          <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7150955" target="_blank" rel="noopener">
+            <span class="when">2025</span>
+            <h3>Replay Clocks for Resource Constrained Distributed Systems</h3>
+            <p class="muted">Preprint · under review at JPDC</p>
+            <ul>
+              <li>Brings Replay Clocks to low-power IoT networks, where every byte on the radio costs energy.</li>
+              <li>On LoRaWAN, cuts transmission latency by 85% and end-to-end latency by 90% compared with vector clocks.</li>
+              <li>Deployed on Arduino hardware: smaller timestamps let radios return to deep sleep sooner, extending battery life.</li>
+            </ul>
+            <p class="cite"><b>I. Lagwankar</b> and S. S. Kulkarni, “Replay clocks for resource constrained distributed systems,” available at SSRN 7150955.</p>
+            <span class="read">Read the paper →</span>
+          </a>
+        </li>
+        <li class="pub">
+          <a href="https://doi.org/10.1145/3631461.3631547" target="_blank" rel="noopener">
+            <span class="when">2024</span>
+            <h3>Replay Clocks</h3>
+            <p class="muted">ICDCN 2024</p>
+            <ul>
+              <li>A compressed logical clock that shrinks vector clocks by almost 90% while preserving causal order between events.</li>
+              <li>Lets distributed computations be replayed offline without spurious event replays.</li>
+              <li>Implementation contributed to ns-3 (MR #2547); the basis of my M.Sc. thesis.</li>
+            </ul>
+            <p class="cite"><b>I. Lagwankar</b> and S. S. Kulkarni, “Replay clocks,” in <i>Proceedings of the 25th International Conference on Distributed Computing and Networking</i>, 2024, pp. 114–123.</p>
+            <span class="read">Read the paper →</span>
+          </a>
+        </li>
+        <li class="pub">
+          <a href="https://ieeexplore.ieee.org/abstract/document/9741454" target="_blank" rel="noopener">
+            <span class="when">2021</span>
+            <h3>The Log Structured Merge Forest</h3>
+            <p class="muted">IEEE CCEM 2021 <span class="badge">Best Paper</span></p>
+            <ul>
+              <li>LSM-tree compaction causes severe p90 latency spikes in high-load key-value stores.</li>
+              <li>A distributed storage layer on LevelDB that schedules compaction around live traffic.</li>
+              <li>Cuts tail latency spikes by 90%.</li>
+            </ul>
+            <p class="cite">A. Kumaraswamy, <b>I. Lagwankar</b>, M. Tejvi, S. N. Anjan, and S. Kalambur, “The log structured merge forest,” in <i>2021 IEEE International Conference on Cloud Computing in Emerging Markets (CCEM)</i>, IEEE, 2021, pp. 23–30.</p>
+            <span class="read">Read the paper →</span>
+          </a>
+        </li>
+        <li class="pub">
+          <a href="https://www.scipost.org/SciPostPhysCore.4.2.013" target="_blank" rel="noopener">
+            <span class="when">2021</span>
+            <h3>Testing New Physics Models with Global Comparisons to Collider Measurements: The Contur Toolkit</h3>
+            <p class="muted">SciPost Physics Core</p>
+            <ul>
+              <li>Contur tests new-physics models against existing Large Hadron Collider measurements.</li>
+              <li>I built the visualization system that helps researchers find energy patterns in LHC collision results, adopted by 5,500+ researchers.</li>
+              <li>Scaled processing of energy-profile points with multithreaded Python, with visualization profiles in Flask and JavaScript.</li>
+            </ul>
+            <p class="cite">A. Buckley, J. M. Butterworth, L. Corpe, M. Habedank, D. Huang, D. Yallup, M. Altakach, G. Bassman, <b>I. Lagwankar</b>, J. Rocamonde, et al., “Testing new physics models with global comparisons to collider measurements: The Contur toolkit,” <i>SciPost Physics Core</i>, vol. 4, no. 2, p. 013, 2021.</p>
+            <span class="read">Read the paper →</span>
+          </a>
+        </li>
+        <li class="pub">
+          <a href="https://ieeexplore.ieee.org/abstract/document/9378269" target="_blank" rel="noopener">
+            <span class="when">2020</span>
+            <h3>Impact of Map-Reduce Framework on Hadoop and Spark MR Application Performance</h3>
+            <p class="muted">IEEE Big Data 2020</p>
+            <ul>
+              <li>Characterizes how the MapReduce framework affects application performance on Hadoop and Spark.</li>
+              <li>Analyzes Big Data Motif runs using Apache Hadoop and BigDataBench.</li>
+              <li>Identifies minimal signals for optimizing resource management in cloud environments.</li>
+            </ul>
+            <p class="cite"><b>I. Lagwankar</b>, A. N. Sankaranarayanan, and S. Kalambur, “Impact of map-reduce framework on hadoop and spark mr application performance,” in <i>2020 IEEE International Conference on Big Data (Big Data)</i>, IEEE, 2020, pp. 2763–2772.</p>
+            <span class="read">Read the paper →</span>
+          </a>
+        </li>
+        <li class="pub">
+          <a href="https://link.springer.com/chapter/10.1007/978-3-030-60248-2_40" target="_blank" rel="noopener">
+            <span class="when">2020</span>
+            <h3>Efficient Thermography Guided Learning for Breast Cancer Detection</h3>
+            <p class="muted">ICA3PP 2020</p>
+            <ul>
+              <li>Detects breast cancer from thermographic images.</li>
+              <li>Uses Dask-ML to train models in parallel.</li>
+              <li>A custom voting algorithm designed for efficient, on-the-fly retraining.</li>
+            </ul>
+            <p class="cite">V. Rajashekar, <b>I. Lagwankar</b>, D. P. SN, and R. Nagpal, “Efficient thermography guided learning for breast cancer detection,” in <i>Algorithms and Architectures for Parallel Processing: ICA3PP 2020</i>, Springer, 2020, pp. 592–600.</p>
+            <span class="read">Read the paper →</span>
+          </a>
+        </li>
+      </ol>
+    </div>
   </section>
 
   <!-- Projects -->
@@ -245,87 +362,6 @@
     </div>
   </section>
 
-  <!-- Publications -->
-  <section id="publications">
-    <h2>Publications</h2>
-    <p class="muted hint">Hover a title for authors &amp; link</p>
-    <ol class="pubs">
-      <li tabindex="0">
-        <span class="when">2026</span>
-        <div><span class="title">Simulating Delay Tolerant Networking with ns-3</span> <span class="muted">ICNS3 2026 · <span class="award">Best Paper</span></span></div>
-        <div class="card">
-          <p><b>I. Lagwankar</b>, G. Klevering, A. G. Hylton, S. S. Kulkarni</p>
-          <p class="muted">Proceedings of the 2026 International Conference on ns-3, pp. 62–72</p>
-          <p class="award">Best Paper Award</p>
-          <a href="https://doi.org/10.1145/3837358.3837366" target="_blank" rel="noopener">Read the paper →</a>
-        </div>
-      </li>
-      <li tabindex="0">
-        <span class="when">2025</span>
-        <div><span class="title">Clock Skew Models for ns-3</span> <span class="muted">ICNS3 2025</span></div>
-        <div class="card">
-          <p><b>I. K. Lagwankar</b>, S. S. Kulkarni</p>
-          <p class="muted">Proceedings of the 2025 International Conference on ns-3 (ACM), pp. 70–81</p>
-          <a href="https://doi.org/10.1145/3747204.3747208" target="_blank" rel="noopener">Read the paper →</a>
-        </div>
-      </li>
-      <li tabindex="0">
-        <span class="when">2025</span>
-        <div><span class="title">Replay Clocks for Resource Constrained Distributed Systems</span> <span class="muted">Preprint · under review at JPDC</span></div>
-        <div class="card">
-          <p><b>I. Lagwankar</b>, S. S. Kulkarni</p>
-          <p class="muted">Available on SSRN (7150955)</p>
-          <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7150955" target="_blank" rel="noopener">Read the preprint →</a>
-        </div>
-      </li>
-      <li tabindex="0">
-        <span class="when">2024</span>
-        <div><span class="title">Replay Clocks</span> <span class="muted">ICDCN 2024</span></div>
-        <div class="card">
-          <p><b>I. Lagwankar</b>, S. S. Kulkarni</p>
-          <p class="muted">25th International Conference on Distributed Computing and Networking, pp. 114–123</p>
-          <a href="https://doi.org/10.1145/3631461.3631547" target="_blank" rel="noopener">Read the paper →</a>
-        </div>
-      </li>
-      <li tabindex="0">
-        <span class="when">2021</span>
-        <div><span class="title">The Log Structured Merge Forest</span> <span class="muted">IEEE CCEM 2021 · <span class="award">Best Paper</span></span></div>
-        <div class="card">
-          <p>A. Kumaraswamy, <b>I. Lagwankar</b>, M. Tejvi, S. N. Anjan, S. Kalambur</p>
-          <p class="muted">IEEE International Conference on Cloud Computing in Emerging Markets, pp. 23–30</p>
-          <p class="award">Best Paper Award</p>
-          <a href="https://ieeexplore.ieee.org/abstract/document/9741454" target="_blank" rel="noopener">Read the paper →</a>
-        </div>
-      </li>
-      <li tabindex="0">
-        <span class="when">2021</span>
-        <div><span class="title">Testing New Physics Models with Global Comparisons to Collider Measurements: The Contur Toolkit</span> <span class="muted">SciPost Physics Core</span></div>
-        <div class="card">
-          <p>A. Buckley, J. M. Butterworth, L. Corpe, M. Habedank, D. Huang, D. Yallup, M. Altakach, G. Bassman, <b>I. Lagwankar</b>, J. Rocamonde, et al.</p>
-          <p class="muted">SciPost Physics Core 4(2), 013</p>
-          <a href="https://www.scipost.org/SciPostPhysCore.4.2.013" target="_blank" rel="noopener">Read the paper →</a>
-        </div>
-      </li>
-      <li tabindex="0">
-        <span class="when">2020</span>
-        <div><span class="title">Impact of Map-Reduce Framework on Hadoop and Spark MR Application Performance</span> <span class="muted">IEEE Big Data 2020</span></div>
-        <div class="card">
-          <p><b>I. Lagwankar</b>, A. N. Sankaranarayanan, S. Kalambur</p>
-          <p class="muted">2020 IEEE International Conference on Big Data, pp. 2763–2772</p>
-          <a href="https://ieeexplore.ieee.org/abstract/document/9378269" target="_blank" rel="noopener">Read the paper →</a>
-        </div>
-      </li>
-      <li tabindex="0">
-        <span class="when">2020</span>
-        <div><span class="title">Efficient Thermography Guided Learning for Breast Cancer Detection</span> <span class="muted">ICA3PP 2020</span></div>
-        <div class="card">
-          <p>V. Rajashekar, <b>I. Lagwankar</b>, D. P. SN, R. Nagpal</p>
-          <p class="muted">Algorithms and Architectures for Parallel Processing (Springer), pp. 592–600</p>
-          <a href="https://link.springer.com/chapter/10.1007/978-3-030-60248-2_40" target="_blank" rel="noopener">Read the paper →</a>
-        </div>
-      </li>
-    </ol>
-  </section>
 
   <!-- Awards -->
   <section id="awards">
@@ -369,6 +405,6 @@
 
 <footer class="footer">Ishaan Lagwankar · East Lansing, Michigan · <a href="mailto:lagwanka@msu.edu">lagwanka@msu.edu</a></footer>
 
-<script src="assets/site.js?v=4"></script>
+<script src="assets/site.js?v=5"></script>
 </body>
 </html>

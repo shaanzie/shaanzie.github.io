@@ -37,7 +37,7 @@ a:hover { color: var(--green); }
 
 /* ---------- Sections (full-width bands) ---------- */
 main > section { padding: 4.5rem var(--gutter); }
-#experience, #publications, #references { background: var(--tint); }
+#experience, #references { background: var(--tint); }
 h2 { font-size: 1.85rem; font-weight: 800; color: var(--green); letter-spacing: -.01em; margin-bottom: 2rem; }
 h2::after { content: ""; display: block; width: 2.5rem; height: 4px; border-radius: 2px; background: var(--green-mid); margin-top: .6rem; }
 h3 { font-size: 1.08rem; font-weight: 700; line-height: 1.4; }
@@ -138,35 +138,28 @@ h1 { font-size: clamp(2.3rem, 4.5vw, 3.3rem); font-weight: 800; line-height: 1.1
 .projects li { margin-bottom: .25rem; }
 .projects .links { margin-top: auto; padding-top: .75rem; border-top: 1px solid var(--line); font-size: .92rem; }
 
-/* ---------- Publications ---------- */
-.hint { font-size: .9rem; margin: -1rem 0 1.25rem; }
-.pubs { list-style: none; padding: .5rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
-.pubs > li {
-  position: relative; display: grid; grid-template-columns: 4.25rem 1fr; gap: 1rem; align-items: baseline;
-  padding: .85rem 1rem; border-radius: 8px; outline: none;
-  transition: background .15s;
+/* ---------- Publications (tab): whole card links to the paper ---------- */
+.timeline > li.pub { padding: 0; }
+.pub > a {
+  display: flex; flex-direction: column; gap: .35rem;
+  padding: 1.25rem 1.5rem; color: inherit; font-weight: 400; text-decoration: none; border-radius: inherit;
 }
-.pubs > li + li { border-top: 1px solid var(--line); }
-.pubs > li:hover, .pubs > li:focus-within { background: var(--tint); z-index: 5; }
-.pubs .when { justify-self: start; background: var(--tint-2); color: var(--green); padding: .05rem .55rem; border-radius: 6px; }
-.pubs .title { font-weight: 700; }
-.pubs > li > div > .muted { display: block; font-size: .9rem; }
-.pubs > li:hover .title, .pubs > li:focus-within .title { color: var(--green); }
-.award { color: var(--green-mid); font-weight: 800; }
-.card {
-  position: absolute; z-index: 6; left: 5.75rem; top: calc(100% - .4rem);
-  width: min(32rem, calc(100% - 6rem));
-  display: grid; gap: .35rem; padding: 1rem 1.25rem;
-  background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--green-mid); border-radius: 10px;
-  box-shadow: var(--shadow-hover); font-size: .92rem;
-  opacity: 0; visibility: hidden; transform: translateY(4px);
-  transition: opacity .15s, transform .15s, visibility 0s linear .15s;
+.pub > a:hover h3, .pub > a:focus-visible h3 { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.pub > a:focus-visible { outline: 3px solid var(--green-mid); outline-offset: 2px; }
+.pub ul { margin-top: .35rem; }
+.badge {
+  display: inline-block; margin-left: .4rem; vertical-align: 1px;
+  font-size: .72rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase;
+  color: #fff; background: var(--green-mid); padding: .1rem .5rem; border-radius: 999px;
 }
-.pubs > li:hover .card, .pubs > li:focus-within .card { opacity: 1; visibility: visible; transform: none; transition: opacity .15s, transform .15s; }
-.card b { font-weight: 800; color: var(--green); }
-.card .award { font-size: .85rem; }
-.card a { justify-self: start; margin-top: .25rem; background: var(--green); color: #fff; text-decoration: none; padding: .35rem .9rem; border-radius: 8px; font-size: .88rem; }
-.card a:hover { background: var(--green-dark); color: #fff; }
+.cite {
+  margin-top: .5rem; padding: .7rem .9rem; border-radius: 8px;
+  background: var(--tint); border-left: 3px solid var(--green-mid);
+  font-size: .86rem; line-height: 1.55; color: var(--muted);
+}
+.cite b { color: var(--text); font-weight: 700; }
+.read { align-self: start; margin-top: .4rem; font-size: .9rem; font-weight: 700; color: var(--green-mid); }
+.pub > a:hover .read { color: var(--green); }
 
 /* ---------- Contact ---------- */
 #contact { background: linear-gradient(135deg, var(--green) 0%, var(--green-dark) 100%); color: #fff; }
@@ -200,18 +193,8 @@ h1 { font-size: clamp(2.3rem, 4.5vw, 3.3rem); font-weight: 800; line-height: 1.1
   .timeline > li::before { left: -1.75rem; }
   .timeline::before, .timeline .tl-fill { left: 5px; }
 }
-/* Touch screens: show paper details under each title */
-@media (hover: none), (max-width: 800px) {
-  .hint { display: none; }
-  .pubs > li { grid-template-columns: 1fr; gap: .3rem; }
-  .card {
-    position: static; width: auto; opacity: 1; visibility: visible; transform: none;
-    padding: .25rem 0 0; border: 0; box-shadow: none; background: none;
-  }
-}
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
 @media print {
   .topbar, .tabs { display: none; }
   [role="tabpanel"][hidden] { display: block; }
-  .card { position: static; opacity: 1; visibility: visible; border: 0; box-shadow: none; padding: 0; }
 }
