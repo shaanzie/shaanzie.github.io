@@ -4,292 +4,446 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ishaan Lagwankar</title>
-  <meta name="description" content="Ishaan Lagwankar — Ph.D. student in Computer Science and Engineering at Michigan State University, working on distributed systems, delay tolerant networking, and ns-3.">
+  <meta name="description" content="Ishaan Lagwankar, Ph.D. student at Michigan State University working on distributed systems and networks. Seeking software engineering internships for Summer 2027.">
   <meta property="og:title" content="Ishaan Lagwankar">
-  <meta property="og:description" content="Ph.D. student at Michigan State University · Distributed Systems &amp; Networks">
+  <meta property="og:description" content="Ph.D. student, Michigan State University. Seeking software engineering internships for Summer 2027.">
   <meta property="og:image" content="img/dp.jpeg">
   <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
   <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 
-<header class="topbar">
-  <nav class="wrap nav">
-    <a class="brand" href="#top">Ishaan Lagwankar</a>
-    <ul>
-      <li><a href="#research">Research</a></li>
-      <li><a href="#publications">Publications</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="CV.pdf">CV</a></li>
+<nav class="nav" aria-label="Sections">
+  <a class="nav-name" href="#top">I. Lagwankar</a>
+  <ul>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#awards">Awards</a></li>
+    <li><a href="#references">References</a></li>
+    <li><a href="#documents">Documents</a></li>
+  </ul>
+</nav>
+
+<!-- ================= Intro ================= -->
+<header id="top" class="hero">
+  <div class="hero-text">
+    <p class="kicker">Ph.D. Student · Computer Science &amp; Engineering · Michigan State University</p>
+    <h1>Ishaan<br>Lagwankar</h1>
+
+    <p class="seeking">
+      I'm looking for <strong>software engineering internships for Summer 2027</strong>.
+    </p>
+
+    <div class="about">
+      <p>
+        I'm a third-year Ph.D. student at Michigan State University, advised by Prof. Sandeep Kulkarni.
+        I build distributed systems and network infrastructure. Right now that means a delay tolerant networking
+        stack for ns-3, built with NASA's Interplanetary Network team, and compact logical clocks that let
+        low-power IoT devices trace and replay what happened across a network.
+      </p>
+      <p>
+        Before grad school I was a software engineer at Societe Generale, building Spark, Hadoop, and Jenkins
+        pipelines over roughly 20&nbsp;TB of trading data a day. I mostly write C++ and Python, and I like
+        work where systems engineering and careful measurement meet.
+      </p>
+    </div>
+
+    <ul class="hero-links">
+      <li><a href="mailto:lagwanka@msu.edu">lagwanka@msu.edu</a></li>
+      <li><a href="https://github.com/shaanzie" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://linkedin.com/in/ishaan-lagwankar" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://scholar.google.com/citations?user=REEpGN8AAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a></li>
+      <li><a href="ResumeWithoutPhone.pdf" target="_blank" rel="noopener">Resume</a></li>
     </ul>
-  </nav>
+  </div>
+  <figure class="hero-photo">
+    <img src="img/dp.jpeg" alt="Ishaan Lagwankar" width="800" height="800">
+  </figure>
 </header>
 
-<main id="top" class="wrap">
+<main>
 
-  <!-- ============ Intro ============ -->
-  <section class="intro">
-    <img class="portrait" src="img/dp.jpeg" alt="Portrait of Ishaan Lagwankar" width="180" height="180">
-    <div>
-      <h1>Ishaan Lagwankar</h1>
-      <p class="role">Ph.D. Student, Computer Science and Engineering<br>Michigan State University</p>
-      <p>
-        I work on <strong>distributed systems and computer networks</strong>: how to reason about time,
-        causality, and connectivity when clocks drift, links disappear, and messages take minutes to arrive.
-        My recent work builds simulation infrastructure for <strong>delay tolerant and deep-space networks</strong>
-        in ns-3, in collaboration with NASA, alongside <strong>compact logical clocks</strong> for tracing
-        and replaying distributed computations.
-      </p>
-      <ul class="links">
-        <li><a href="mailto:lagwanka@msu.edu">lagwanka@msu.edu</a></li>
-        <li><a href="https://github.com/shaanzie">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/ishaan-lagwankar/">LinkedIn</a></li>
-        <li><a href="CV.pdf">CV (PDF)</a></li>
-      </ul>
-    </div>
-  </section>
-
-  <!-- ============ Highlights ============ -->
-  <section class="highlights" aria-label="Highlights">
-    <div><span class="tag award">Best Paper</span> ICNS3 2026: <em>Simulating Delay Tolerant Networking with ns-3</em></div>
-    <div><span class="tag">Collaboration</span> NASA Interplanetary Networking, with Alan G. Hylton (2025–present)</div>
-    <div><span class="tag">Open Source</span> Three contributions merged into <a href="https://gitlab.com/nsnam/ns-3-dev">ns-3</a>: DTN, clock skew, replay clocks</div>
-  </section>
-
-  <!-- ============ Research ============ -->
-  <section id="research">
-    <h2>Research</h2>
-    <div class="grid two">
-      <article class="card">
-        <h3>Interplanetary &amp; delay tolerant networking</h3>
-        <p>A native Bundle Protocol v7 stack for ns-3 with UDP, TCP, and LTP convergence layers and Contact Graph
-          Routing, validated on the Mars Relay Network and Starlink topologies of up to 8,192 nodes. A companion study of
-          TCP over LunaNet and Mars relays spans 560,000+ simulation runs.</p>
-      </article>
-      <article class="card">
-        <h3>Time and causality in distributed systems</h3>
-        <p>Replay Clocks compress vector clocks by almost 90% while preserving causality, so distributed computations
-          can be replayed offline, even on constrained networks like LoRaWAN. Clock skew models bring realistic drift
-          to ns-3 for testing consensus and leader election.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ============ Publications ============ -->
-  <section id="publications">
+<!-- ================= Publications ================= -->
+<section id="publications" class="section">
+  <div class="section-head">
+    <span class="num">01</span>
     <h2>Publications</h2>
+    <p class="hint">Hover over a paper for details and a link.</p>
+  </div>
 
-    <h3 class="sub">Conference papers</h3>
-    <ol class="pubs">
-      <li>
-        <span class="title">Simulating Delay Tolerant Networking with ns-3</span>
-        <span class="authors"><b>I. Lagwankar</b>, G. Klevering, A. G. Hylton, S. S. Kulkarni</span>
-        <span class="venue">International Conference on ns-3 (ICNS3), 2026, pp. 62–72</span>
-        <span class="tag award">Best Paper</span>
-        <a class="tag link" href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2826">Code</a>
-      </li>
-      <li>
-        <span class="title">Clock Skew Models for ns-3</span>
-        <span class="authors"><b>I. K. Lagwankar</b>, S. S. Kulkarni</span>
-        <span class="venue">International Conference on ns-3 (ICNS3 ’25), ACM, 2025, pp. 70–81</span>
-        <a class="tag link" href="https://doi.org/10.1145/3747204.3747208">DOI</a>
-        <a class="tag link" href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2533">Code</a>
-      </li>
-      <li>
-        <span class="title">Replay Clocks</span>
-        <span class="authors"><b>I. Lagwankar</b>, S. S. Kulkarni</span>
-        <span class="venue">25th International Conference on Distributed Computing and Networking (ICDCN), 2024, pp. 114–123</span>
-        <a class="tag link" href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2547">Code</a>
-      </li>
-      <li>
-        <span class="title">The Log Structured Merge Forest</span>
-        <span class="authors">A. Kumaraswamy, <b>I. Lagwankar</b>, M. Tejvi, S. N. Anjan, S. Kalambur</span>
-        <span class="venue">IEEE International Conference on Cloud Computing in Emerging Markets (CCEM), 2021, pp. 23–30</span>
-        <span class="tag award">Best Paper</span>
-      </li>
-      <li>
-        <span class="title">Impact of Map-Reduce Framework on Hadoop and Spark MR Application Performance</span>
-        <span class="authors"><b>I. Lagwankar</b>, A. N. Sankaranarayanan, S. Kalambur</span>
-        <span class="venue">IEEE International Conference on Big Data (Big Data), 2020, pp. 2763–2772</span>
-      </li>
-      <li>
-        <span class="title">Efficient Thermography Guided Learning for Breast Cancer Detection</span>
-        <span class="authors">V. Rajashekar, <b>I. Lagwankar</b>, D. P. SN, R. Nagpal</span>
-        <span class="venue">ICA3PP 2020, Springer, pp. 592–600</span>
-        <a class="tag link" href="https://link.springer.com/chapter/10.1007/978-3-030-60248-2_40">Paper</a>
-      </li>
-    </ol>
+  <ol class="pubs">
+    <li class="pub" tabindex="0">
+      <span class="pub-year">2026</span>
+      <div class="pub-main">
+        <span class="pub-title">Simulating Delay Tolerant Networking with ns-3</span>
+        <span class="pub-venue">ICNS3 2026 · <em class="award">Best Paper</em></span>
+      </div>
+      <aside class="pub-card">
+        <p class="card-authors"><b>I. Lagwankar</b>, G. Klevering, A. G. Hylton, S. S. Kulkarni</p>
+        <p class="card-venue">Proceedings of the 2026 International Conference on ns-3, pp. 62–72</p>
+        <p class="card-note">Best Paper Award</p>
+        <a class="card-link" href="https://doi.org/10.1145/3837358.3837366" target="_blank" rel="noopener">Read the paper →</a>
+      </aside>
+    </li>
 
-    <h3 class="sub">Journal articles &amp; preprints</h3>
-    <ol class="pubs">
-      <li>
-        <span class="title">Replay Clocks for Resource Constrained Distributed Systems</span>
-        <span class="authors"><b>I. Lagwankar</b>, S. S. Kulkarni</span>
-        <span class="venue">Preprint, SSRN 7150955</span>
-      </li>
-      <li>
-        <span class="title">Testing New Physics Models with Global Comparisons to Collider Measurements: The Contur Toolkit</span>
-        <span class="authors">A. Buckley, J. M. Butterworth, L. Corpe, M. Habedank, D. Huang, D. Yallup, M. Altakach, G. Bassman, <b>I. Lagwankar</b>, J. Rocamonde, et al.</span>
-        <span class="venue">SciPost Physics Core 4(2), 013, 2021</span>
-        <a class="tag link" href="https://www.scipost.org/SciPostPhysCore.4.2.013">Paper</a>
-      </li>
-    </ol>
-  </section>
+    <li class="pub" tabindex="0">
+      <span class="pub-year">2025</span>
+      <div class="pub-main">
+        <span class="pub-title">Clock Skew Models for ns-3</span>
+        <span class="pub-venue">ICNS3 2025</span>
+      </div>
+      <aside class="pub-card">
+        <p class="card-authors"><b>I. K. Lagwankar</b>, S. S. Kulkarni</p>
+        <p class="card-venue">Proceedings of the 2025 International Conference on ns-3 (ACM), pp. 70–81</p>
+        <a class="card-link" href="https://doi.org/10.1145/3747204.3747208" target="_blank" rel="noopener">Read the paper →</a>
+      </aside>
+    </li>
 
-  <!-- ============ Projects ============ -->
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="grid three">
-      <article class="card">
-        <h3>DTN Stack for ns-3</h3>
-        <p>Bundle Protocol v7 with UDP, TCP, and LTP convergence layers and three Dijkstra-based Contact Graph Routing
-          variants, built with NASA. Validated on the Mars Relay Network and on Starlink topologies of up to 8,192 nodes.</p>
-        <p class="meta"><span class="tag award">Best Paper, ICNS3 2026</span> <a href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2826">MR #2826</a></p>
-      </article>
-      <article class="card">
-        <h3>TCP in Deep-Space Networks</h3>
-        <p>Benchmarked NewReno, Cubic, BBR, and Hybla end-to-end and as DTN convergence layers on LunaNet and the Mars
-          Relay Network across 560,000+ ns-3 runs. End-to-end TCP completes no Mars transfers; DTN with tuned TCP succeeds.</p>
-      </article>
-      <article class="card">
-        <h3>PyCG-DTN</h3>
-        <p>Generates contact plans and link rates for space networks from NASA SPICE ephemerides and dynamic link
-          budgets.</p>
-        <p class="meta">Poster, Michigan Space Grant Consortium 2026</p>
-      </article>
-      <article class="card">
-        <h3>Replay Clocks</h3>
-        <p>Vector clock compression that shrinks clocks by almost 90% while preserving causality. On LoRaWAN, cut
-          transmission latency by 85% and end-to-end latency by 90%.</p>
-        <p class="meta"><a href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2547">MR #2547</a></p>
-      </article>
-      <article class="card">
-        <h3>Clock Skew Models for ns-3</h3>
-        <p>Per-node clock drift and an NTP-style synchronization layer for ns-3, which previously gave every node a
-          perfect global clock.</p>
-        <p class="meta"><a href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2533">MR #2533</a></p>
-      </article>
-      <article class="card">
-        <h3>Causality Diagrams with HVCs</h3>
-        <p>A tracer that turns hybrid vector clock timestamps into swimlane diagrams for locating failures in
-          distributed systems, with an API reusable across frameworks.</p>
-      </article>
-      <article class="card">
-        <h3>Log Structured Merge Forest</h3>
-        <p>A distributed LSM-tree storage layer on LevelDB that schedules compaction around live traffic, cutting tail
-          latency spikes by 90%.</p>
-        <p class="meta"><span class="tag award">Best Paper, IEEE CCEM 2021</span></p>
-      </article>
-      <article class="card">
-        <h3>CONTUR Visualiser</h3>
-        <p>A web platform presenting LHC simulation results from CERN for the CONTUR toolkit (UCL / Glasgow),
-          adopted by 5,500+ researchers.</p>
-      </article>
-      <article class="card">
-        <h3>Phase Characterisation of Hadoop</h3>
-        <p>Analyzed Big Data Motif runs with Hadoop and BigDataBench to find minimal signals for resource management
-          in the cloud.</p>
-      </article>
-    </div>
-  </section>
+    <li class="pub" tabindex="0">
+      <span class="pub-year">2025</span>
+      <div class="pub-main">
+        <span class="pub-title">Replay Clocks for Resource Constrained Distributed Systems</span>
+        <span class="pub-venue">Preprint · under review at JPDC</span>
+      </div>
+      <aside class="pub-card">
+        <p class="card-authors"><b>I. Lagwankar</b>, S. S. Kulkarni</p>
+        <p class="card-venue">Available on SSRN (7150955)</p>
+        <a class="card-link" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7150955" target="_blank" rel="noopener">Read the preprint →</a>
+      </aside>
+    </li>
 
-  <!-- ============ Experience ============ -->
-  <section id="experience">
+    <li class="pub" tabindex="0">
+      <span class="pub-year">2024</span>
+      <div class="pub-main">
+        <span class="pub-title">Replay Clocks</span>
+        <span class="pub-venue">ICDCN 2024</span>
+      </div>
+      <aside class="pub-card">
+        <p class="card-authors"><b>I. Lagwankar</b>, S. S. Kulkarni</p>
+        <p class="card-venue">25th International Conference on Distributed Computing and Networking, pp. 114–123</p>
+        <a class="card-link" href="https://doi.org/10.1145/3631461.3631547" target="_blank" rel="noopener">Read the paper →</a>
+      </aside>
+    </li>
+
+    <li class="pub" tabindex="0">
+      <span class="pub-year">2021</span>
+      <div class="pub-main">
+        <span class="pub-title">The Log Structured Merge Forest</span>
+        <span class="pub-venue">IEEE CCEM 2021 · <em class="award">Best Paper</em></span>
+      </div>
+      <aside class="pub-card">
+        <p class="card-authors">A. Kumaraswamy, <b>I. Lagwankar</b>, M. Tejvi, S. N. Anjan, S. Kalambur</p>
+        <p class="card-venue">IEEE International Conference on Cloud Computing in Emerging Markets, pp. 23–30</p>
+        <p class="card-note">Best Paper Award</p>
+        <a class="card-link" href="https://ieeexplore.ieee.org/abstract/document/9741454" target="_blank" rel="noopener">Read the paper →</a>
+      </aside>
+    </li>
+
+    <li class="pub" tabindex="0">
+      <span class="pub-year">2021</span>
+      <div class="pub-main">
+        <span class="pub-title">Testing New Physics Models with Global Comparisons to Collider Measurements: The Contur Toolkit</span>
+        <span class="pub-venue">SciPost Physics Core</span>
+      </div>
+      <aside class="pub-card">
+        <p class="card-authors">A. Buckley, J. M. Butterworth, L. Corpe, M. Habedank, D. Huang, D. Yallup, M. Altakach, G. Bassman, <b>I. Lagwankar</b>, J. Rocamonde, et al.</p>
+        <p class="card-venue">SciPost Physics Core 4(2), 013</p>
+        <a class="card-link" href="https://www.scipost.org/SciPostPhysCore.4.2.013" target="_blank" rel="noopener">Read the paper →</a>
+      </aside>
+    </li>
+
+    <li class="pub" tabindex="0">
+      <span class="pub-year">2020</span>
+      <div class="pub-main">
+        <span class="pub-title">Impact of Map-Reduce Framework on Hadoop and Spark MR Application Performance</span>
+        <span class="pub-venue">IEEE Big Data 2020</span>
+      </div>
+      <aside class="pub-card">
+        <p class="card-authors"><b>I. Lagwankar</b>, A. N. Sankaranarayanan, S. Kalambur</p>
+        <p class="card-venue">2020 IEEE International Conference on Big Data, pp. 2763–2772</p>
+        <a class="card-link" href="https://ieeexplore.ieee.org/abstract/document/9378269" target="_blank" rel="noopener">Read the paper →</a>
+      </aside>
+    </li>
+
+    <li class="pub" tabindex="0">
+      <span class="pub-year">2020</span>
+      <div class="pub-main">
+        <span class="pub-title">Efficient Thermography Guided Learning for Breast Cancer Detection</span>
+        <span class="pub-venue">ICA3PP 2020</span>
+      </div>
+      <aside class="pub-card">
+        <p class="card-authors">V. Rajashekar, <b>I. Lagwankar</b>, D. P. SN, R. Nagpal</p>
+        <p class="card-venue">Algorithms and Architectures for Parallel Processing (Springer), pp. 592–600</p>
+        <a class="card-link" href="https://link.springer.com/chapter/10.1007/978-3-030-60248-2_40" target="_blank" rel="noopener">Read the paper →</a>
+      </aside>
+    </li>
+  </ol>
+</section>
+
+<!-- ================= Experience ================= -->
+<section id="experience" class="section">
+  <div class="section-head">
+    <span class="num">02</span>
     <h2>Experience</h2>
-    <ol class="timeline">
-      <li>
-        <span class="when">2022 – present</span>
-        <div>
+  </div>
+
+  <div class="exp">
+    <div class="tabs" role="tablist" aria-label="Experience type">
+      <button role="tab" id="tab-academic" aria-controls="panel-academic" aria-selected="true">Academic</button>
+      <button role="tab" id="tab-work" aria-controls="panel-work" aria-selected="false" tabindex="-1">Work</button>
+    </div>
+
+    <div class="panel" id="panel-academic" role="tabpanel" aria-labelledby="tab-academic">
+      <ol class="timeline">
+        <li class="tl-item">
+          <span class="tl-date">Aug 2024 – present</span>
+          <h3>Ph.D. Researcher, Distributed Systems &amp; Networks</h3>
+          <p class="tl-org">Michigan State University · with NASA Interplanetary Networking</p>
+          <ul>
+            <li>Collaborate with NASA's Interplanetary Network team (Alan G. Hylton) to model and validate deep-space routing in ns-3.</li>
+            <li>Built a Bundle Protocol v7 stack and Contact Graph Routing for ns-3. It won Best Paper at ICNS3 2026, and a follow-up is submitted to IMC 2027.</li>
+            <li>Working with IPNSIG and NASA on the protocol stack for the Solar System Internet.</li>
+          </ul>
+        </li>
+        <li class="tl-item">
+          <span class="tl-date">Aug 2022 – present</span>
           <h3>Course Instructor, Technical Program Manager &amp; Teaching Assistant</h3>
-          <p class="org">Michigan State University</p>
-          <p>Technical program manager for 10 CSE Capstone teams on industry-sponsored projects (Stripe, Henry Ford,
-            Ultra Security, and more). Lead instructor for CSE 220: Programming in C (110 students). TA for CSE 260,
-            CSE 431, and CSE 422, reaching 360+ students.</p>
-        </div>
-      </li>
-      <li>
-        <span class="when">2021 – 2022</span>
-        <div>
-          <h3>Associate Data Scientist</h3>
-          <p class="org">Compliance Division, Societe Generale Global Solutions Centre</p>
-          <p>Built financial surveillance controls in C++ and Python, automated Spark and Hadoop pipelines over
-            ~20 TB of daily stock data, and replaced a legacy deployment tool with Jenkins CI/CD, cutting operational
-            costs by 60%.</p>
-        </div>
-      </li>
-      <li>
-        <span class="when">2020</span>
-        <div>
-          <h3>Summer Student</h3>
-          <p class="org">ATLAS Group, University College London &amp; University of Glasgow</p>
-          <p>Designed the CONTUR visualization system for identifying energy patterns in LHC collisions at CERN.</p>
-        </div>
-      </li>
-      <li>
-        <span class="when">2018 – 2021</span>
-        <div>
-          <h3>Research Intern</h3>
-          <p class="org">Centre for Cloud Computing &amp; Big Data, PES University</p>
-          <p>Designed compaction-aware distributed storage on LevelDB, cutting p90 tail latency by 90%.</p>
-        </div>
-      </li>
-      <li>
-        <span class="when">2019 – 2021</span>
-        <div>
+          <p class="tl-org">Michigan State University</p>
+          <ul>
+            <li>Technical program manager for 10 CSE Capstone teams on projects sponsored by Stripe, Walmart, Henry Ford Health, Ultra Security, and others. I run sprint planning and full-stack reviews.</li>
+            <li>Lead instructor for CSE 220: Programming in C (110 students), covering lectures, labs, and recitations.</li>
+            <li>TA for CSE 260 Discrete Mathematics, CSE 431 Algorithm Engineering, and CSE 422 Computer Networks, reaching 360+ students.</li>
+          </ul>
+        </li>
+        <li class="tl-item">
+          <span class="tl-date">Aug 2022 – May 2024</span>
+          <h3>M.Sc. Researcher</h3>
+          <p class="tl-org">Michigan State University · GPA 4.0/4.0</p>
+          <ul>
+            <li>Thesis: <em>Tracing Distributed Algorithms using Replay Clocks</em>, advised by Prof. Sandeep Kulkarni.</li>
+            <li>Published Replay Clocks at ICDCN 2024 and contributed the implementation to ns-3.</li>
+          </ul>
+        </li>
+        <li class="tl-item">
+          <span class="tl-date">May 2020 – Oct 2020</span>
+          <h3>Research Associate</h3>
+          <p class="tl-org">ATLAS Group, University College London &amp; University of Glasgow (CERN)</p>
+          <ul>
+            <li>Built multithreaded Python pipelines to parse Large Hadron Collider collision data at scale.</li>
+            <li>Shipped interactive Flask/JavaScript visualizations for the CONTUR toolkit, adopted by 5,500+ researchers (SciPost Physics Core 2021).</li>
+          </ul>
+        </li>
+        <li class="tl-item">
+          <span class="tl-date">May 2019 – May 2021</span>
+          <h3>Research Student</h3>
+          <p class="tl-org">Centre for Cloud Computing &amp; Big Data, PES University</p>
+          <ul>
+            <li>Designed a distributed storage layer on LevelDB that schedules LSM-tree compaction around live traffic, cutting p90 tail latency by 90%. It won Best Paper at IEEE CCEM 2021.</li>
+            <li>Characterized Hadoop and Spark MapReduce performance (IEEE Big Data 2020).</li>
+          </ul>
+        </li>
+        <li class="tl-item">
+          <span class="tl-date">May 2019 – May 2021</span>
           <h3>Head of Operations</h3>
-          <p class="org">Microsoft Innovation Lab, PES University</p>
-          <p>Led the university's largest student research community and mentored four projects in NLP, scalable AI,
-            and reinforcement learning.</p>
-        </div>
-      </li>
-    </ol>
-  </section>
+          <p class="tl-org">Microsoft Innovation Lab, PES University</p>
+          <ul>
+            <li>Ran the largest student research community at PES, coordinating hackathons, internships, and research recruitment.</li>
+            <li>Mentored four projects in NLP chatbots, scalable AI, and reinforcement learning for games.</li>
+          </ul>
+        </li>
+        <li class="tl-item">
+          <span class="tl-date">Aug 2017 – May 2021</span>
+          <h3>B.Tech., Computer Science &amp; Engineering</h3>
+          <p class="tl-org">PES University · GPA 3.7/4.0</p>
+          <ul>
+            <li>Specialization in Systems and Computing. MRD Scholarship for outstanding student performance.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
 
-  <!-- ============ Education ============ -->
-  <section id="education">
-    <h2>Education</h2>
-    <ol class="timeline">
-      <li>
-        <span class="when">2024 – present</span>
-        <div>
-          <h3>Ph.D., Computer Science and Engineering</h3>
-          <p class="org">Michigan State University · Distributed Systems and Computer Networks</p>
-        </div>
-      </li>
-      <li>
-        <span class="when">2022 – 2024</span>
-        <div>
-          <h3>M.Sc., Computer Science and Engineering</h3>
-          <p class="org">Michigan State University · GPA 4.0/4.0</p>
-          <p>Thesis: <em>Tracing Distributed Algorithms using Replay Clocks</em></p>
-        </div>
-      </li>
-      <li>
-        <span class="when">2017 – 2021</span>
-        <div>
-          <h3>B.Tech., Computer Science and Engineering</h3>
-          <p class="org">PES University · GPA 3.7/4.0</p>
-        </div>
-      </li>
-    </ol>
-  </section>
+    <div class="panel" id="panel-work" role="tabpanel" aria-labelledby="tab-work" hidden>
+      <ol class="timeline">
+        <li class="tl-item">
+          <span class="tl-date">Jan 2021 – May 2022</span>
+          <h3>Software Engineer</h3>
+          <p class="tl-org">Societe Generale · Compliance</p>
+          <ul>
+            <li>Architected Jenkins ETL pipelines that process ≈20 TB of daily stock data to detect financial misconduct, such as pump-and-dump schemes, via the ASTRIC system. They cut time-to-availability for compliance analysts.</li>
+            <li>Built detection pipelines using hierarchical clustering, linear programming, and likelihood estimation.</li>
+            <li>Built Spark and Hadoop pipelines that profile high-frequency trading across exchanges and surface anomalies for review.</li>
+            <li>Designed a referential Apache Hive database that unifies stock identifiers across exchanges, eliminating many-to-one mapping conflicts.</li>
+            <li>Replaced a legacy deployment tool with Jenkins CI/CD pipelines, reducing operational costs by 60%.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
 
-  <!-- ============ Awards ============ -->
-  <section id="awards">
-    <h2>Awards</h2>
-    <ul class="plain">
-      <li><span class="when">2026</span> Best Paper, International Conference on ns-3 (ICNS3)</li>
-      <li><span class="when">2021</span> Best Paper, IEEE CCEM</li>
-      <li><span class="when">2020</span> MRD Scholarship for Outstanding Student Performance, PES University</li>
-    </ul>
-  </section>
+<!-- ================= Projects ================= -->
+<section id="projects" class="section">
+  <div class="section-head">
+    <span class="num">03</span>
+    <h2>Projects</h2>
+  </div>
+
+  <div class="projects">
+    <!-- For each project, replace the GitHub href with the repository URL. -->
+    <article class="project">
+      <header>
+        <h3>Delay Tolerant Networking Stack for ns-3</h3>
+        <p class="project-meta">C++ · ns-3 · with NASA</p>
+      </header>
+      <ul>
+        <li>Native Bundle Protocol v7 stack with UDP, TCP, and LTP convergence layers.</li>
+        <li>Extensible Contact Graph Routing interface with three Dijkstra-based variants.</li>
+        <li>Validated with a Mars Relay Network study and on Starlink topologies of up to 8,192 nodes.</li>
+        <li>Best Paper at ICNS3 2026; follow-up submitted to IMC 2027.</li>
+      </ul>
+      <p class="project-links">
+        <a href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2826" target="_blank" rel="noopener">ns-3 MR #2826</a>
+        <a href="https://doi.org/10.1145/3837358.3837366" target="_blank" rel="noopener">Paper</a>
+      </p>
+    </article>
+
+    <article class="project">
+      <header>
+        <h3>TCP Performance in Deep-Space Networks (Submitted to ACM IMC 2027)</h3>
+        <p class="project-meta">ns-3 · Congestion control · Measurement</p>
+      </header>
+      <ul>
+        <li>Benchmarked NewReno, Cubic, BBR, and Hybla end-to-end and as hop-by-hop DTN convergence layers.</li>
+        <li>Ran 560,000+ ns-3 simulations on LunaNet and the Mars Relay Network.</li>
+        <li>End-to-end TCP completes no Mars transfers, while DTN succeeds once TCP is tuned.</li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <header>
+        <h3>PyCG-DTN</h3>
+        <p class="project-meta">Python · NASA SPICE</p>
+      </header>
+      <ul>
+        <li>Generates contact plans and link rates for space networks from NASA SPICE ephemerides.</li>
+        <li>Models dynamic link budgets so the contact plans reflect real orbital geometry.</li>
+        <li>Poster at the Michigan Space Grant Consortium, 2026.</li>
+      </ul>
+      <p class="project-links">
+        <a href="https://pypi.org/project/pycg-dtn/" target="_blank" rel="noopener">PyPI Repository</a>
+      </p>
+    </article>
+
+    <article class="project">
+      <header>
+        <h3>Replay Clocks</h3>
+        <p class="project-meta">C++ · Arduino · LoRaWAN</p>
+      </header>
+      <ul>
+        <li>Compressed causal timestamps that shrink vector clocks by almost 90% without spurious replays.</li>
+        <li>Cut transmission latency by 85% and end-to-end latency by 90% on LoRaWAN.</li>
+        <li>Deployed on Arduino hardware: smaller messages let radios return to deep sleep sooner, extending battery life.</li>
+      </ul>
+      <p class="project-links">
+        <a href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2547" target="_blank" rel="noopener">ns-3 MR #2547</a>
+        <a href="https://doi.org/10.1145/3631461.3631547" target="_blank" rel="noopener">Paper</a>
+        <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7150955" target="_blank" rel="noopener">Journal</a>
+      </p>
+    </article>
+
+    <article class="project">
+      <header>
+        <h3>Clock Skew Models for ns-3</h3>
+        <p class="project-meta">C++ · ns-3</p>
+      </header>
+      <ul>
+        <li>Per-node clock drift models. Before this, every ns-3 node shared a perfect global clock.</li>
+        <li>NTP-style synchronization layer on top of the drift models.</li>
+        <li>Makes it possible to test consensus, leader election, and synchronization protocols under controlled drift.</li>
+      </ul>
+      <p class="project-links">
+        <a href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2533" target="_blank" rel="noopener">ns-3 MR #2533</a>
+        <a href="https://doi.org/10.1145/3747204.3747208" target="_blank" rel="noopener">Paper</a>
+      </p>
+    </article>
+  </div>
+</section>
+
+<!-- ================= Awards ================= -->
+<section id="awards" class="section">
+  <div class="section-head">
+    <span class="num">04</span>
+    <h2>Awards &amp; Achievements</h2>
+  </div>
+
+  <table class="awards">
+    <tbody>
+      <tr><td>2026</td><th scope="row">Best Paper, International Conference on ns-3 (ICNS3)</th><td>Simulating Delay Tolerant Networking with ns-3</td></tr>
+      <tr><td>2026</td><th scope="row">Poster, Michigan Space Grant Consortium</th><td>PyCG-DTN</td></tr>
+      <tr><td>2024–26</td><th scope="row">Three contributions merged into ns-3</th><td>DTN stack, clock skew models, Replay Clocks</td></tr>
+      <tr><td>2024</td><th scope="row">M.Sc. completed with a 4.0/4.0 GPA</th><td>Michigan State University</td></tr>
+      <tr><td>2021</td><th scope="row">Best Paper, IEEE CCEM</th><td>The Log Structured Merge Forest</td></tr>
+      <tr><td>2020</td><th scope="row">MRD Scholarship for Outstanding Student Performance</th><td>PES University</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ================= References ================= -->
+<section id="references" class="section">
+  <div class="section-head">
+    <span class="num">05</span>
+    <h2>References</h2>
+  </div>
+
+  <div class="refs">
+    <div class="ref">
+      <h3>Dr. Sandeep S. Kulkarni</h3>
+      <p>Professor, Computer Science &amp; Engineering<br>Michigan State University</p>
+      <p class="ref-rel">Ph.D. and M.Sc. advisor</p>
+      <!-- TODO: add contact email if you want it shown -->
+    </div>
+    <div class="ref">
+      <h3>Dr. Alan G. Hylton</h3>
+      <p>NASA</p>
+      <p class="ref-rel">Collaborator, Interplanetary Networking</p>
+      <!-- TODO: add title and contact email if you want them shown -->
+    </div>
+  </div>
+  <p class="refs-note">Contact details are available on request.</p>
+</section>
+
+<!-- ================= Documents ================= -->
+<section id="documents" class="section docs-section">
+  <div class="section-head">
+    <span class="num">06</span>
+    <h2>Documents</h2>
+  </div>
+
+  <div class="docs">
+    <a class="doc" href="CV.pdf" target="_blank" rel="noopener">
+      <span class="doc-name">Curriculum Vitae</span>
+      <span class="doc-desc">Full academic record: publications, teaching, and service</span>
+      <span class="doc-open">Open PDF ↗</span>
+    </a>
+    <a class="doc" href="ResumeWithoutPhone.pdf" target="_blank" rel="noopener">
+      <span class="doc-name">Resume</span>
+      <span class="doc-desc">One page, for software engineering roles</span>
+      <span class="doc-open">Open PDF ↗</span>
+    </a>
+  </div>
+</section>
 
 </main>
 
-<footer class="wrap footer">
-  <p>© 2026 Ishaan Lagwankar · <a href="mailto:lagwanka@msu.edu">lagwanka@msu.edu</a></p>
+<footer class="footer">
+  <span>Ishaan Lagwankar · East Lansing, Michigan</span>
+  <a href="mailto:lagwanka@msu.edu">lagwanka@msu.edu</a>
 </footer>
 
+<script src="assets/site.js"></script>
 </body>
 </html>
