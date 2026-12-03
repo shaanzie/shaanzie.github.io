@@ -1,23 +1,8 @@
+// Experience tabs and timeline highlight.
 (function () {
-  "use strict";
-
-  /* ---------- Nav: solid after the hero, mark current section ---------- */
-  var nav = document.querySelector(".nav");
-  var hero = document.querySelector(".hero");
-  var navLinks = Array.prototype.slice.call(nav.querySelectorAll("ul a"));
-  var sections = navLinks.map(function (a) { return document.querySelector(a.getAttribute("href")); });
-
-  function updateNav() {
-    nav.classList.toggle("is-solid", hero.getBoundingClientRect().bottom <= nav.offsetHeight);
-    var current = -1;
-    sections.forEach(function (s, i) {
-      if (s && s.getBoundingClientRect().top <= window.innerHeight * 0.35) current = i;
-    });
-    navLinks.forEach(function (a, i) { a.classList.toggle("is-current", i === current); });
-  }
-
-  /* ---------- Experience tabs ---------- */
-  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs [role="tab"]'));
+  var tabs = Array.from(document.querySelectorAll('[role="tab"]'));
+  var timelines = Array.from(document.querySelectorAll(".timeline"));
+  var hovered = null;
 
   function selectTab(tab) {
     tabs.forEach(function (t) {
@@ -26,7 +11,7 @@
       t.tabIndex = on ? 0 : -1;
       document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
     });
-    updateTimelines();
+    update();
   }
 
   tabs.forEach(function (tab, i) {
@@ -40,52 +25,36 @@
     });
   });
 
-  /* ---------- Timeline: highlight the entry you're reading ---------- */
-  var timelines = Array.prototype.slice.call(document.querySelectorAll(".timeline"));
-  var hovered = null;
-
+  // Highlight the entry being read (or hovered), filling the line down to it.
   timelines.forEach(function (tl) {
     var fill = document.createElement("span");
     fill.className = "tl-fill";
-    fill.setAttribute("aria-hidden", "true");
     tl.prepend(fill);
-    tl.querySelectorAll(".tl-item").forEach(function (item) {
-      item.addEventListener("mouseenter", function () { hovered = item; updateTimelines(); });
-      item.addEventListener("mouseleave", function () { hovered = null; updateTimelines(); });
+    tl.querySelectorAll(":scope > li").forEach(function (item) {
+      item.addEventListener("mouseenter", function () { hovered = item; update(); });
+      item.addEventListener("mouseleave", function () { hovered = null; update(); });
     });
   });
 
-  function updateTimelines() {
-    var line = window.innerHeight * 0.45;
+  function update() {
     timelines.forEach(function (tl) {
-      if (tl.offsetParent === null) return; // hidden tab
-      var items = Array.prototype.slice.call(tl.querySelectorAll(".tl-item"));
-      var active = -1;
-      if (hovered && items.indexOf(hovered) !== -1) {
-        active = items.indexOf(hovered);
-      } else {
-        items.forEach(function (it, i) { if (it.getBoundingClientRect().top <= line) active = i; });
-        var r = tl.getBoundingClientRect();
-        if (r.bottom < 0 || r.top > window.innerHeight) active = -1;
+      if (tl.offsetParent === null) return;
+      var items = Array.from(tl.querySelectorAll(":scope > li"));
+      var active = items.indexOf(hovered);
+      if (active === -1) {
+        items.forEach(function (it, i) {
+          if (it.getBoundingClientRect().top <= window.innerHeight * 0.5) active = i;
+        });
       }
       items.forEach(function (it, i) {
         it.classList.toggle("is-active", i === active);
-        it.classList.toggle("is-past", active !== -1 && i < active);
+        it.classList.toggle("is-past", i < active);
       });
-      tl.classList.toggle("has-active", active !== -1);
-      var fill = tl.querySelector(".tl-fill");
-      fill.style.height = active === -1 ? "0px" : (items[active].offsetTop + 10) + "px";
+      tl.querySelector(".tl-fill").style.height = active === -1 ? "0" : items[active].offsetTop + 6 + "px";
     });
   }
 
-  var ticking = false;
-  function onScroll() {
-    if (ticking) return;
-    ticking = true;
-    requestAnimationFrame(function () { updateNav(); updateTimelines(); ticking = false; });
-  }
-  window.addEventListener("scroll", onScroll, { passive: true });
-  window.addEventListener("resize", onScroll);
-  updateNav();
-  updateTimelines();
+  window.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
+  update();
 })();
