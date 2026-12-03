@@ -74,7 +74,7 @@
       });
       tl.classList.toggle("has-active", active !== -1);
       var fill = tl.querySelector(".tl-fill");
-      fill.style.height = active === -1 ? "0px" : (items[active].offsetTop + 5) + "px";
+      fill.style.height = active === -1 ? "0px" : (items[active].offsetTop + 10) + "px";
     });
   }
 
