@@ -8,7 +8,9 @@
   <meta property="og:title" content="Ishaan Lagwankar">
   <meta property="og:description" content="Ph.D. student, Michigan State University. Seeking software engineering internships for Summer 2027.">
   <meta property="og:image" content="img/dp.jpeg">
-  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="img/favicon.png" type="image/png" sizes="48x48">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@500;700;900&family=Schibsted+Grotesk:ital,wght@0,400;0,500;0,700;1,400&family=Martian+Mono:wght@400;500&display=swap">
@@ -17,8 +19,9 @@
 <body>
 
 <nav class="nav" aria-label="Sections">
-  <a class="nav-name" href="#top">I. Lagwankar</a>
+  <a class="nav-name" href="#top">Ishaan Lagwankar</a>
   <ul>
+    <li><a href="#education">Education</a></li>
     <li><a href="#publications">Publications</a></li>
     <li><a href="#experience">Experience</a></li>
     <li><a href="#projects">Projects</a></li>
@@ -31,7 +34,7 @@
 <!-- ================= Intro ================= -->
 <header id="top" class="hero">
   <div class="hero-text">
-    <p class="kicker">Ph.D. Student · Computer Science &amp; Engineering · Michigan State University</p>
+    <p class="kicker">Ph.D. Student, Computer Science &amp; Engineering, Michigan State University, East Lansing, Michigan, USA 48823</p>
     <h1><span>Ishaan</span><span>Lagwankar</span></h1>
 
     <p class="seeking">
@@ -40,15 +43,13 @@
 
     <div class="about">
       <p>
-        I'm a third-year Ph.D. student at Michigan State University, advised by Prof. Sandeep Kulkarni.
-        I build distributed systems and network infrastructure. Right now that means a delay tolerant networking
-        stack for ns-3, built with NASA's Interplanetary Network team, and compact logical clocks that let
-        low-power IoT devices trace and replay what happened across a network.
-      </p>
-      <p>
-        Before grad school I was a software engineer at Societe Generale, building Spark, Hadoop, and Jenkins
-        pipelines over roughly 20&nbsp;TB of trading data a day. I mostly write C++ and Python, and I like
-        work where systems engineering and careful measurement meet.
+        I'm a 4th-year Graduate Student at Michigan State University. I research distributed simulation techniques and strategies
+        that allow systems to be effectively tested on generic hardware before expensive emulations. Specifically, I focus on
+        clock synchronization and fault tolerance studies of modern distributed systems, especially on causal and temporal
+        ordering and observability of distributed systems. 
+        I also work on the Delay Tolerant Networking project, designing protocols for the Solar System Internet, in collaboration with NASA.
+        Before grad school I was a software engineer at Societe Generale, with experience in Machine Learning techniques and 
+        distributed database management. 
       </p>
     </div>
 
@@ -66,6 +67,48 @@
 </header>
 
 <main>
+
+<!-- ================= Education ================= -->
+<section id="education" class="section">
+  <div class="section-head">
+    <h2>Education</h2>
+  </div>
+
+  <div class="edu">
+    <article class="degree">
+      <p class="degree-when">2024 – 2028</p>
+      <p class="degree-status">Expected May 2028</p>
+      <h3>Ph.D., Computer Science</h3>
+      <p class="degree-school">Michigan State University</p>
+      <ul>
+        <li>Focus: Distributed Systems and Computer Networks</li>
+        <li>Research on clock synchronization, causality, and delay tolerant networking</li>
+      </ul>
+    </article>
+
+    <article class="degree">
+      <p class="degree-when">2022 – 2024</p>
+      <p class="degree-status">GPA 4.0 / 4.0</p>
+      <h3>M.Sc., Computer Science</h3>
+      <p class="degree-school">Michigan State University</p>
+      <ul>
+        <li>Thesis: <em>Tracing Distributed Algorithms using Replay Clocks</em></li>
+        <li>Coursework: Distributed Systems, Advanced Computer Networks, Parallel Computing, Computer &amp; Network Security, Advanced Software Engineering, Foundations of Computing</li>
+      </ul>
+    </article>
+
+    <article class="degree">
+      <p class="degree-when">2017 – 2021</p>
+      <p class="degree-status">GPA 3.7 / 4.0</p>
+      <h3>B.Tech., Computer Science &amp; Engineering</h3>
+      <p class="degree-school">PES University, Bengaluru</p>
+      <ul>
+        <li>Specialization: Systems and Computing</li>
+        <li>MRD Scholarship for Outstanding Student Performance</li>
+      </ul>
+    </article>
+  </div>
+</section>
 
 <!-- ================= Publications ================= -->
 <section id="publications" class="section">
@@ -202,7 +245,7 @@
           <h3>Ph.D. Researcher, Distributed Systems &amp; Networks</h3>
           <p class="tl-org">Michigan State University · with NASA Interplanetary Networking</p>
           <ul>
-            <li>Collaborate with NASA's Interplanetary Network team (Alan G. Hylton) to model and validate deep-space routing in ns-3.</li>
+            <li>Collaborate with NASA to model and validate deep-space routing in ns-3.</li>
             <li>Built a Bundle Protocol v7 stack and Contact Graph Routing for ns-3. It won Best Paper at ICNS3 2026, and a follow-up is submitted to IMC 2027.</li>
             <li>Working with IPNSIG and NASA on the protocol stack for the Solar System Internet.</li>
           </ul>
@@ -220,7 +263,7 @@
         <li class="tl-item">
           <span class="tl-date">Aug 2022 – May 2024</span>
           <h3>M.Sc. Researcher</h3>
-          <p class="tl-org">Michigan State University · GPA 4.0/4.0</p>
+          <p class="tl-org">Michigan State University</p>
           <ul>
             <li>Thesis: <em>Tracing Distributed Algorithms using Replay Clocks</em>, advised by Prof. Sandeep Kulkarni.</li>
             <li>Published Replay Clocks at ICDCN 2024 and contributed the implementation to ns-3.</li>
@@ -251,14 +294,6 @@
           <ul>
             <li>Ran the largest student research community at PES, coordinating hackathons, internships, and research recruitment.</li>
             <li>Mentored four projects in NLP chatbots, scalable AI, and reinforcement learning for games.</li>
-          </ul>
-        </li>
-        <li class="tl-item">
-          <span class="tl-date">Aug 2017 – May 2021</span>
-          <h3>B.Tech., Computer Science &amp; Engineering</h3>
-          <p class="tl-org">PES University · GPA 3.7/4.0</p>
-          <ul>
-            <li>Specialization in Systems and Computing. MRD Scholarship for outstanding student performance.</li>
           </ul>
         </li>
       </ol>
@@ -294,13 +329,13 @@
     <article class="project">
       <header>
         <h3>Delay Tolerant Networking Stack for ns-3</h3>
-        <p class="project-meta">C++ · ns-3 · with NASA</p>
+        <p class="project-meta">ns-3 · DTN · NASA</p>
       </header>
       <ul>
         <li>Native Bundle Protocol v7 stack with UDP, TCP, and LTP convergence layers.</li>
         <li>Extensible Contact Graph Routing interface with three Dijkstra-based variants.</li>
         <li>Validated with a Mars Relay Network study and on Starlink topologies of up to 8,192 nodes.</li>
-        <li>Best Paper at ICNS3 2026; follow-up submitted to IMC 2027.</li>
+        <li>Best Paper at ICNS3 2026.</li>
       </ul>
       <p class="project-links">
         <a href="https://gitlab.com/nsnam/ns-3-dev/-/merge_requests/2826" target="_blank" rel="noopener">ns-3 MR #2826</a>
@@ -311,12 +346,13 @@
     <article class="project">
       <header>
         <h3>TCP Performance in Deep-Space Networks (Submitted to ACM IMC 2027)</h3>
-        <p class="project-meta">ns-3 · Congestion control · Measurement</p>
+        <p class="project-meta">ns-3 · TCP · DTN</p>
       </header>
       <ul>
         <li>Benchmarked NewReno, Cubic, BBR, and Hybla end-to-end and as hop-by-hop DTN convergence layers.</li>
         <li>Ran 560,000+ ns-3 simulations on LunaNet and the Mars Relay Network.</li>
         <li>End-to-end TCP completes no Mars transfers, while DTN succeeds once TCP is tuned.</li>
+        <li>Submitted to ACM IMC 2027.</li>
       </ul>
     </article>
 
@@ -328,7 +364,7 @@
       <ul>
         <li>Generates contact plans and link rates for space networks from NASA SPICE ephemerides.</li>
         <li>Models dynamic link budgets so the contact plans reflect real orbital geometry.</li>
-        <li>Poster at the Michigan Space Grant Consortium, 2026.</li>
+        <li>Poster at the Michigan Space Grant Consortium, 2026, published on PyPI.</li>
       </ul>
       <p class="project-links">
         <a href="https://pypi.org/project/pycg-dtn/" target="_blank" rel="noopener">PyPI Repository</a>
@@ -338,7 +374,7 @@
     <article class="project">
       <header>
         <h3>Replay Clocks</h3>
-        <p class="project-meta">C++ · Arduino · LoRaWAN</p>
+        <p class="project-meta">C++ · Clocks · LoRaWAN</p>
       </header>
       <ul>
         <li>Compressed causal timestamps that shrink vector clocks by almost 90% without spurious replays.</li>
@@ -355,7 +391,7 @@
     <article class="project">
       <header>
         <h3>Clock Skew Models for ns-3</h3>
-        <p class="project-meta">C++ · ns-3</p>
+        <p class="project-meta">ns-3 · Clocks</p>
       </header>
       <ul>
         <li>Per-node clock drift models. Before this, every ns-3 node shared a perfect global clock.</li>
@@ -380,8 +416,6 @@
     <tbody>
       <tr><td>2026</td><th scope="row">Best Paper, International Conference on ns-3 (ICNS3)</th><td>Simulating Delay Tolerant Networking with ns-3</td></tr>
       <tr><td>2026</td><th scope="row">Poster, Michigan Space Grant Consortium</th><td>PyCG-DTN</td></tr>
-      <tr><td>2024–26</td><th scope="row">Three contributions merged into ns-3</th><td>DTN stack, clock skew models, Replay Clocks</td></tr>
-      <tr><td>2024</td><th scope="row">M.Sc. completed with a 4.0/4.0 GPA</th><td>Michigan State University</td></tr>
       <tr><td>2021</td><th scope="row">Best Paper, IEEE CCEM</th><td>The Log Structured Merge Forest</td></tr>
       <tr><td>2020</td><th scope="row">MRD Scholarship for Outstanding Student Performance</th><td>PES University</td></tr>
     </tbody>

@@ -94,6 +94,18 @@ a:hover { background: var(--green); color: var(--white); text-decoration: none; 
 }
 .hint { font: 400 .7rem var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--ink-soft); padding-bottom: .5rem; }
 
+/* ================= Education ================= */
+.edu { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: var(--line) solid var(--ink); }
+.degree { display: flex; flex-direction: column; gap: .35rem; padding: 1.5rem 1.75rem 1.75rem 0; }
+.degree + .degree { padding-left: 1.75rem; border-left: var(--line) solid var(--ink); }
+.degree-when { font: 900 clamp(2.6rem, 4.2vw, 3.8rem)/.9 var(--display); color: transparent; -webkit-text-stroke: 2px var(--green); }
+.degree-status { align-self: start; font: 500 .7rem var(--mono); text-transform: uppercase; letter-spacing: .04em; background: var(--green); color: var(--white); padding: .1rem .45rem; margin: .4rem 0 .6rem; }
+.degree h3 { font: 700 clamp(1.6rem, 2.1vw, 2rem)/1 var(--display); text-transform: uppercase; color: var(--ink); }
+.degree-school { font-style: italic; color: var(--ink-soft); margin-bottom: .5rem; }
+.degree ul { padding-left: 1.1rem; list-style: square; font-size: .95rem; }
+.degree li { margin-bottom: .3rem; }
+.degree li::marker { color: var(--green); }
+
 /* ================= Publications ================= */
 .pubs { list-style: none; padding: 0; margin: 0; }
 .pub {
@@ -252,6 +264,8 @@ a:hover { background: var(--green); color: var(--white); text-decoration: none; 
   .hero-photo { order: -1; border-left: 0; border-bottom: var(--line) solid var(--ink); padding: 2rem var(--pad) 2.5rem; }
   .hero-photo img { width: min(75%, 22rem); }
   .projects, .refs, .docs { grid-template-columns: 1fr; }
+  .edu { grid-template-columns: 1fr; }
+  .degree, .degree + .degree { padding-left: 0; border-left: 0; border-bottom: 1px solid var(--ink); }
   .awards td:last-child { display: none; }
   .awards td:first-child { width: 5.5rem; font-size: 1.6rem; }
 }
